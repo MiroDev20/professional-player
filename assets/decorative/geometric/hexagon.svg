@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Competitive hexagonal ring</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M248.000 128.000L188.000 231.923L68.000 231.923L8.000 128.000L68.000 24.077L188.000 24.077Z M219.000 128.000L173.500 206.808L82.500 206.808L37.000 128.000L82.500 49.192L173.500 49.192Z" fill="#101014" fill-rule="evenodd"/>
+  <path d="M244.000 128.000L186.000 228.459L70.000 228.459L12.000 128.000L70.000 27.541L186.000 27.541Z M219.000 128.000L173.500 206.808L82.500 206.808L37.000 128.000L82.500 49.192L173.500 49.192Z" fill="url(#rim)" fill-rule="evenodd"/>
+  <path d="M237.000 128.000L182.500 222.397L73.500 222.397L19.000 128.000L73.500 33.603L182.500 33.603Z M219.000 128.000L173.500 206.808L82.500 206.808L37.000 128.000L82.500 49.192L173.500 49.192Z" fill="url(#metal)" fill-rule="evenodd"/>
+  <path d="M226.000 128.000L177.000 212.870L79.000 212.870L30.000 128.000L79.000 43.130L177.000 43.130Z M219.000 128.000L173.500 206.808L82.500 206.808L37.000 128.000L82.500 49.192L173.500 49.192Z" fill="#101014" fill-rule="evenodd"/>
+  <path d="M224.000 128.000L176.000 211.138L80.000 211.138L32.000 128.000L80.000 44.862L176.000 44.862Z M221.000 128.000L174.500 208.540L81.500 208.540L35.000 128.000L81.500 47.460L174.500 47.460Z" fill="url(#light)" fill-rule="evenodd"/>
+  <path d="M248.000 128.000L188.000 231.923L68.000 231.923L8.000 128.000L68.000 24.077L188.000 24.077Z" fill="none" stroke="#24133E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M237.000 128.000L182.500 222.397L73.500 222.397L19.000 128.000L73.500 33.603L182.500 33.603Z" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1" stroke-linejoin="round"/>
+</svg>

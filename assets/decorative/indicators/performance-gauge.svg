@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+<title>Medidor semicircular competitivo de Kairo</title>
+<desc>Medidor decorativo estático. La aguja apunta al 70% de una escala ilustrativa. El grupo gauge-needle se puede rotar alrededor de 128,109 entre -90 y 90 grados. No representa mediciones reales.</desc>
+<defs>
+<linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="20" y1="109" x2="236" y2="109"><stop stop-color="#C125FF"/><stop offset=".48" stop-color="#9146FF"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".16" stop-color="#B8B4CE"/><stop offset=".43" stop-color="#514D67"/><stop offset=".53" stop-color="#1D1C2A"/><stop offset=".82" stop-color="#45435A"/><stop offset="1" stop-color="#A3A1BB"/></linearGradient>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="22" y1="109" x2="234" y2="109"><stop stop-color="#F0C3FF"/><stop offset=".45" stop-color="#C18AFF"/><stop offset="1" stop-color="#BDF7FF"/></linearGradient>
+<linearGradient id="track" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24133E"/><stop offset=".5" stop-color="#101014"/><stop offset="1" stop-color="#102A36"/></linearGradient>
+</defs>
+<g id="metallic-frame" stroke-linecap="butt">
+<path d="M32.000 109.000 A96 96 0 0 1 224.000 109.000" fill="none" stroke="#101014" stroke-width="24" />
+<path d="M32.000 109.000 A96 96 0 0 1 224.000 109.000" fill="none" stroke="url(#rim)" stroke-width="21" />
+<path d="M32.000 109.000 A96 96 0 0 1 224.000 109.000" fill="none" stroke="url(#metal)" stroke-width="16" />
+<path d="M23.000 109.000 A105 105 0 0 1 233.000 109.000" fill="none" stroke="url(#light)" stroke-width="1.5" />
+<path d="M41.000 109.000 A87 87 0 0 1 215.000 109.000" fill="none" stroke="url(#rim)" stroke-width="2" />
+<path d="M50.000 109.000 A78 78 0 0 1 206.000 109.000" fill="none" stroke="#101014" stroke-width="14" />
+<path d="M50.000 109.000 A78 78 0 0 1 206.000 109.000" fill="none" stroke="url(#track)" stroke-width="10" />
+</g>
+<g id="gauge-scale">
+<path d="M50.038 106.550 A78 78 0 0 1 53.097 87.239" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M47.040 106.456 A81 81 0 0 1 50.216 86.402" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M54.611 82.578 A78 78 0 0 1 63.488 65.157" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M51.789 81.562 A81 81 0 0 1 61.006 63.471" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M66.368 61.193 A78 78 0 0 1 80.193 47.368" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M63.997 59.355 A81 81 0 0 1 78.355 44.997" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M84.157 44.488 A78 78 0 0 1 101.578 35.611" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M82.471 42.006 A81 81 0 0 1 100.562 32.789" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M106.239 34.097 A78 78 0 0 1 125.550 31.038" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M105.402 31.216 A81 81 0 0 1 125.456 28.040" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M130.450 31.038 A78 78 0 0 1 149.761 34.097" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M130.544 28.040 A81 81 0 0 1 150.598 31.216" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M154.422 35.611 A78 78 0 0 1 171.843 44.488" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M155.438 32.789 A81 81 0 0 1 173.529 42.006" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M175.807 47.368 A78 78 0 0 1 189.632 61.193" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M177.645 44.997 A81 81 0 0 1 192.003 59.355" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M192.512 65.157 A78 78 0 0 1 201.389 82.578" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M194.994 63.471 A81 81 0 0 1 204.211 81.562" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M202.903 87.239 A78 78 0 0 1 205.962 106.550" fill="none" stroke="url(#rim)" stroke-width="9" opacity=".92"/>
+<path d="M205.784 86.402 A81 81 0 0 1 208.960 106.456" fill="none" stroke="url(#light)" stroke-width="1.3" />
+<path d="M63.000 109.000 L70.000 109.000" fill="none" stroke="url(#light)" stroke-width="2" />
+<path d="M61.825 98.519 L65.776 99.145" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M64.279 88.296 L68.083 89.532" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M68.303 78.583 L71.867 80.399" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M73.796 69.618 L77.032 71.970" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M82.038 63.038 L86.988 67.988" fill="none" stroke="url(#light)" stroke-width="2" />
+<path d="M88.618 54.796 L90.970 58.032" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M97.583 49.303 L99.399 52.867" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M107.296 45.279 L108.532 49.083" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M117.519 42.825 L118.145 46.776" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M128.000 44.000 L128.000 51.000" fill="none" stroke="url(#light)" stroke-width="2" />
+<path d="M138.481 42.825 L137.855 46.776" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M148.704 45.279 L147.468 49.083" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M158.417 49.303 L156.601 52.867" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M167.382 54.796 L165.030 58.032" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M173.962 63.038 L169.012 67.988" fill="none" stroke="url(#light)" stroke-width="2" />
+<path d="M182.204 69.618 L178.968 71.970" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M187.697 78.583 L184.133 80.399" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M191.721 88.296 L187.917 89.532" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M194.175 98.519 L190.224 99.145" fill="none" stroke="#746C91" stroke-width="1" />
+<path d="M193.000 109.000 L186.000 109.000" fill="none" stroke="url(#light)" stroke-width="2" />
+</g>
+<g id="gauge-needle" transform="rotate(36 128 109)">
+<path d="M128 39 L134 105 L128 115 L122 105 Z" fill="#101014" stroke="#101014" stroke-width="3"/>
+<path d="M128 39 L134 105 L128 115 L122 105 Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="1.5"/>
+<path d="M128 43 L128 105 L123 105 Z" fill="#F5F5FA"/>
+</g>
+<g id="needle-hub">
+<circle cx="128" cy="109" r="11" fill="#101014" stroke="url(#rim)" stroke-width="2.5"/>
+<circle cx="128" cy="109" r="7.5" fill="url(#metal)" stroke="url(#light)" stroke-width="1"/>
+<circle cx="128" cy="109" r="3" fill="#F5F5FA"/>
+</g>
+</svg>

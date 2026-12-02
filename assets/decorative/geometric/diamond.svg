@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Competitive diamond</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9146FF"/><stop offset=".24" stop-color="#54229B"/><stop offset=".57" stop-color="#24133E"/><stop offset=".79" stop-color="#142D4A"/><stop offset="1" stop-color="#008DAD"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M128 8L248 128L128 248L8 128Z" fill="#101014" stroke="#24133E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M128 12L244 128L128 244L12 128Z" fill="url(#rim)"/>
+  <path d="M128 19L237 128L128 237L19 128Z" fill="url(#metal)"/>
+  <path d="M128 30L226 128L128 226L30 128Z" fill="#101014"/>
+  <path d="M128 34L222 128L128 222L34 128Z" fill="url(#face)"/>
+  <path d="M128 34L222 128L128 108L34 128Z" fill="#F5F5FA" opacity=".13"/>
+  <path d="M128 108L222 128L128 222Z" fill="#101014" opacity=".17"/>
+  <path d="M30 128L128 30L226 128M30 128L128 226L226 128" fill="none" stroke="url(#light)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M19 128L128 19L237 128M19 128L128 237L237 128" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1"/>
+  <path d="M34 128L128 34" fill="none" stroke="#D6ADFF" stroke-width="1.4"/>
+  <path d="M128 222L222 128" fill="none" stroke="#00D9FF" stroke-width="1.4"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Retícula circular competitiva de Kairo</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="45" y1="250" x2="467" y2="250"><stop stop-color="#B42CFF"/><stop offset=".46" stop-color="#9146FF"/><stop offset=".63" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".19" stop-color="#9693B2"/><stop offset=".48" stop-color="#4E4B65"/><stop offset=".52" stop-color="#353245"/><stop offset="1" stop-color="#101014"/></linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="35" y1="256" x2="477" y2="256"><stop stop-color="#D9BCFF"/><stop offset=".43" stop-color="#9146FF"/><stop offset=".72" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/></linearGradient>
+  </defs>
+  <g id="outer-ring">
+    <path d="M461.457 281.227 A207 207 0 0 1 281.227 461.457 L277.815 433.666 A179 179 0 0 0 433.666 277.815 Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+    <path d="M458.301 282.274 A204 204 0 0 1 282.274 458.301 L279.441 436.484 A182 182 0 0 0 436.484 279.441 Z" fill="url(#rim)"/>
+    <path d="M453.159 283.007 A199 199 0 0 1 283.007 453.159 L281.515 442.261 A188 188 0 0 0 442.261 281.515 Z" fill="url(#metal)"/>
+    <path d="M456.034 284.113 A202 202 0 0 1 284.113 456.034" fill="none" stroke="url(#light)" stroke-width="2"/>
+    <path d="M438.209 281.608 A184 184 0 0 1 281.608 438.209" fill="none" stroke="url(#light)" stroke-width="3"/>
+    <path d="M416.987 287.293 A164 164 0 0 1 287.293 416.987" fill="none" stroke="url(#rim)" stroke-width="3"/>
+    <path d="M230.773 461.457 A207 207 0 0 1 50.543 281.227 L78.334 277.815 A179 179 0 0 0 234.185 433.666 Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+    <path d="M229.726 458.301 A204 204 0 0 1 53.699 282.274 L75.516 279.441 A182 182 0 0 0 232.559 436.484 Z" fill="url(#rim)"/>
+    <path d="M228.993 453.159 A199 199 0 0 1 58.841 283.007 L69.739 281.515 A188 188 0 0 0 230.485 442.261 Z" fill="url(#metal)"/>
+    <path d="M227.887 456.034 A202 202 0 0 1 55.966 284.113" fill="none" stroke="url(#light)" stroke-width="2"/>
+    <path d="M230.392 438.209 A184 184 0 0 1 73.791 281.608" fill="none" stroke="url(#light)" stroke-width="3"/>
+    <path d="M224.707 416.987 A164 164 0 0 1 95.013 287.293" fill="none" stroke="url(#rim)" stroke-width="3"/>
+    <path d="M50.543 230.773 A207 207 0 0 1 230.773 50.543 L234.185 78.334 A179 179 0 0 0 78.334 234.185 Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+    <path d="M53.699 229.726 A204 204 0 0 1 229.726 53.699 L232.559 75.516 A182 182 0 0 0 75.516 232.559 Z" fill="url(#rim)"/>
+    <path d="M58.841 228.993 A199 199 0 0 1 228.993 58.841 L230.485 69.739 A188 188 0 0 0 69.739 230.485 Z" fill="url(#metal)"/>
+    <path d="M55.966 227.887 A202 202 0 0 1 227.887 55.966" fill="none" stroke="url(#light)" stroke-width="2"/>
+    <path d="M73.791 230.392 A184 184 0 0 1 230.392 73.791" fill="none" stroke="url(#light)" stroke-width="3"/>
+    <path d="M95.013 224.707 A164 164 0 0 1 224.707 95.013" fill="none" stroke="url(#rim)" stroke-width="3"/>
+    <path d="M281.227 50.543 A207 207 0 0 1 461.457 230.773 L433.666 234.185 A179 179 0 0 0 277.815 78.334 Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+    <path d="M282.274 53.699 A204 204 0 0 1 458.301 229.726 L436.484 232.559 A182 182 0 0 0 279.441 75.516 Z" fill="url(#rim)"/>
+    <path d="M283.007 58.841 A199 199 0 0 1 453.159 228.993 L442.261 230.485 A188 188 0 0 0 281.515 69.739 Z" fill="url(#metal)"/>
+    <path d="M284.113 55.966 A202 202 0 0 1 456.034 227.887" fill="none" stroke="url(#light)" stroke-width="2"/>
+    <path d="M281.608 73.791 A184 184 0 0 1 438.209 230.392" fill="none" stroke="url(#light)" stroke-width="3"/>
+    <path d="M287.293 95.013 A164 164 0 0 1 416.987 224.707" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  </g>
+  <g id="cardinal-markers">
+    <g transform="rotate(0 256 256)">
+      <path d="M244 21H268L272 29V97L264 105H248L240 97V29Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+      <path d="M246 25H266L268 30V95L262 101H250L244 95V30Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M252 31H260V94H252Z" fill="#F5F5FA"/>
+      <path d="M256 115V146M256 160V183" stroke="#9146FF" stroke-width="3" stroke-linecap="square"/>
+    </g>
+    <g transform="rotate(90 256 256)">
+      <path d="M244 21H268L272 29V97L264 105H248L240 97V29Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+      <path d="M246 25H266L268 30V95L262 101H250L244 95V30Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M252 31H260V94H252Z" fill="#F5F5FA"/>
+      <path d="M256 115V146M256 160V183" stroke="#9146FF" stroke-width="3" stroke-linecap="square"/>
+    </g>
+    <g transform="rotate(180 256 256)">
+      <path d="M244 21H268L272 29V97L264 105H248L240 97V29Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+      <path d="M246 25H266L268 30V95L262 101H250L244 95V30Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M252 31H260V94H252Z" fill="#F5F5FA"/>
+      <path d="M256 115V146M256 160V183" stroke="#9146FF" stroke-width="3" stroke-linecap="square"/>
+    </g>
+    <g transform="rotate(270 256 256)">
+      <path d="M244 21H268L272 29V97L264 105H248L240 97V29Z" fill="#101014" stroke="#24133E" stroke-width="2"/>
+      <path d="M246 25H266L268 30V95L262 101H250L244 95V30Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M252 31H260V94H252Z" fill="#F5F5FA"/>
+      <path d="M256 115V146M256 160V183" stroke="#9146FF" stroke-width="3" stroke-linecap="square"/>
+    </g>
+  </g>
+  <g id="center-reticle" fill="none">
+    <circle cx="256" cy="256" r="46" stroke="#24133E" stroke-width="7"/>
+    <circle cx="256" cy="256" r="46" stroke="url(#light)" stroke-width="3"/>
+    <path d="M256 222V245M256 267V290M222 256H245M267 256H290" stroke="#F5F5FA" stroke-width="4" stroke-linecap="square"/>
+    <circle cx="256" cy="256" r="3" fill="#F5F5FA"/>
+  </g>
+</svg>

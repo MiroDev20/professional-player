@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Barras de señal competitivas de Kairo</title>
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".22" stop-color="#A9A6C4"/><stop offset=".5" stop-color="#56536D"/><stop offset=".54" stop-color="#343246"/><stop offset="1" stop-color="#101014"/></linearGradient>
+<linearGradient id="base-rim" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="242" y2="0"><stop stop-color="#B42CFF"/><stop offset=".48" stop-color="#9146FF"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+<linearGradient id="bar-1-fill" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#E9B5FF"/><stop offset=".18" stop-color="#B42CFF"/><stop offset=".55" stop-color="#432069"/><stop offset="1" stop-color="#151420"/></linearGradient>
+<linearGradient id="bar-2-fill" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#D8B9FF"/><stop offset=".18" stop-color="#9146FF"/><stop offset=".55" stop-color="#3A286C"/><stop offset="1" stop-color="#151420"/></linearGradient>
+<linearGradient id="bar-3-fill" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#CCD7FF"/><stop offset=".18" stop-color="#6265EA"/><stop offset=".55" stop-color="#273D7B"/><stop offset="1" stop-color="#151420"/></linearGradient>
+<linearGradient id="bar-4-fill" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#CBFAFF"/><stop offset=".18" stop-color="#00D9FF"/><stop offset=".55" stop-color="#07536A"/><stop offset="1" stop-color="#151420"/></linearGradient>
+</defs>
+<g id="signal-bar-1" stroke-linejoin="round">
+<path d="M21 164L34 151H67V214H21Z" fill="#101014" stroke="#24133E" stroke-width="6"/>
+<path d="M21 164L34 151H67V214H21Z" fill="url(#metal)" stroke="#B42CFF" stroke-width="2"/>
+<path d="M28 168L37 158H60V207H28Z" fill="#101014" stroke="#E9B5FF" stroke-width="1.2"/>
+<path d="M31 170L39 162H56V203H31Z" fill="url(#bar-1-fill)" stroke="#B42CFF" stroke-width="1.5"/>
+<path d="M31 170L39 162H56L31 188Z" fill="#F5F5FA" opacity=".20"/>
+<path d="M25 210V166L36 155H63" fill="none" stroke="#E9B5FF" stroke-width="1.6" opacity=".9"/>
+<path d="M63 159V210H26" fill="none" stroke="#B42CFF" stroke-width="1.8"/>
+</g>
+<g id="signal-bar-2" stroke-linejoin="round">
+<path d="M77 125L90 112H123V214H77Z" fill="#101014" stroke="#24133E" stroke-width="6"/>
+<path d="M77 125L90 112H123V214H77Z" fill="url(#metal)" stroke="#9146FF" stroke-width="2"/>
+<path d="M84 129L93 119H116V207H84Z" fill="#101014" stroke="#D8B9FF" stroke-width="1.2"/>
+<path d="M87 131L95 123H112V203H87Z" fill="url(#bar-2-fill)" stroke="#9146FF" stroke-width="1.5"/>
+<path d="M87 131L95 123H112L87 149Z" fill="#F5F5FA" opacity=".20"/>
+<path d="M81 210V127L92 116H119" fill="none" stroke="#D8B9FF" stroke-width="1.6" opacity=".9"/>
+<path d="M119 120V210H82" fill="none" stroke="#9146FF" stroke-width="1.8"/>
+</g>
+<g id="signal-bar-3" stroke-linejoin="round">
+<path d="M133 86L146 73H179V214H133Z" fill="#101014" stroke="#24133E" stroke-width="6"/>
+<path d="M133 86L146 73H179V214H133Z" fill="url(#metal)" stroke="#6265EA" stroke-width="2"/>
+<path d="M140 90L149 80H172V207H140Z" fill="#101014" stroke="#CCD7FF" stroke-width="1.2"/>
+<path d="M143 92L151 84H168V203H143Z" fill="url(#bar-3-fill)" stroke="#6265EA" stroke-width="1.5"/>
+<path d="M143 92L151 84H168L143 110Z" fill="#F5F5FA" opacity=".20"/>
+<path d="M137 210V88L148 77H175" fill="none" stroke="#CCD7FF" stroke-width="1.6" opacity=".9"/>
+<path d="M175 81V210H138" fill="none" stroke="#6265EA" stroke-width="1.8"/>
+</g>
+<g id="signal-bar-4" stroke-linejoin="round">
+<path d="M189 47L202 34H235V214H189Z" fill="#101014" stroke="#24133E" stroke-width="6"/>
+<path d="M189 47L202 34H235V214H189Z" fill="url(#metal)" stroke="#00D9FF" stroke-width="2"/>
+<path d="M196 51L205 41H228V207H196Z" fill="#101014" stroke="#CBFAFF" stroke-width="1.2"/>
+<path d="M199 53L207 45H224V203H199Z" fill="url(#bar-4-fill)" stroke="#00D9FF" stroke-width="1.5"/>
+<path d="M199 53L207 45H224L199 71Z" fill="#F5F5FA" opacity=".20"/>
+<path d="M193 210V49L204 38H231" fill="none" stroke="#CBFAFF" stroke-width="1.6" opacity=".9"/>
+<path d="M231 42V210H194" fill="none" stroke="#00D9FF" stroke-width="1.8"/>
+</g>
+<g id="signal-base" stroke-linejoin="round">
+<path d="M12 224H244L232 237H24Z" fill="#101014" stroke="#24133E" stroke-width="3"/>
+<path d="M15 225H241L231 235H25Z" fill="url(#metal)" stroke="url(#base-rim)" stroke-width="1.5"/>
+<path d="M24 228H232L228 232H28Z" fill="url(#base-rim)"/>
+</g></svg>

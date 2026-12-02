@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Indicador de advertencia competitivo de Kairo</title>
+<defs>
+ <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="16" y1="128" x2="240" y2="128"><stop stop-color="#B42CFF"/><stop offset=".45" stop-color="#9146FF"/><stop offset=".7" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".19" stop-color="#A9A6C4"/><stop offset=".48" stop-color="#56536D"/><stop offset=".53" stop-color="#343246"/><stop offset="1" stop-color="#101014"/></linearGradient>
+ <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="25" y1="128" x2="231" y2="128"><stop stop-color="#E6BFFF"/><stop offset=".46" stop-color="#B66BFF"/><stop offset=".75" stop-color="#00D9FF"/><stop offset="1" stop-color="#D0FAFF"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#32165C"/><stop offset=".55" stop-color="#101014"/><stop offset="1" stop-color="#092C39"/></linearGradient>
+ <linearGradient id="symbol" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".56" stop-color="#F5F5FA"/><stop offset=".57" stop-color="#B0A9D3"/><stop offset="1" stop-color="#E1E8FA"/></linearGradient>
+</defs>
+<g id="frame" stroke-linejoin="round">
+ <path d="M128 20 Q139 20 145 31 L237 202 Q246 222 225 229 H31 Q10 222 19 202 L111 31 Q117 20 128 20Z" fill="#101014" stroke="#24133E" stroke-width="3"/>
+ <path d="M128 26 Q135 26 140 35 L231 205 Q239 220 222 223 H34 Q17 220 25 205 L116 35 Q121 26 128 26Z" fill="url(#rim)" stroke="url(#light)" stroke-width="1.5"/>
+ <path d="M128 32 Q133 32 137 40 L224 203 Q231 216 218 217 H38 Q25 216 32 203 L119 40 Q123 32 128 32Z" fill="url(#metal)"/>
+ <path d="M128 40 Q131 40 134 46 L216 201 Q221 209 213 210 H43 Q35 209 40 201 L122 46 Q125 40 128 40Z" fill="#101014" stroke="url(#rim)" stroke-width="3"/>
+ <path d="M128 49 L209 201 H47Z" fill="url(#panel)"/>
+ <path d="M128 29 Q122 29 118 37 L27 207" fill="none" stroke="#F5F5FA" stroke-width="1.4" opacity=".8"/>
+ <path d="M229 207 Q233 219 219 220 H144" fill="none" stroke="#B3F9FF" stroke-width="1.5"/>
+ <path d="M42 213 H73 M79 213 H92 M164 213 H177 M183 213 H214" fill="none" stroke="url(#light)" stroke-width="2.5"/>
+</g>
+<g id="warning-symbol" stroke-linejoin="round">
+ <path d="M115 82 Q115 76 121 76 H135 Q141 76 141 82 L138 145 Q138 150 133 150 H123 Q118 150 118 145Z" fill="#101014" stroke="#9146FF" stroke-width="5" opacity=".6"/>
+ <path d="M115 82 Q115 76 121 76 H135 Q141 76 141 82 L138 145 Q138 150 133 150 H123 Q118 150 118 145Z" fill="url(#symbol)" stroke="#F5F5FA" stroke-width="1.1"/>
+ <circle cx="128" cy="174" r="12" fill="#101014" stroke="#9146FF" stroke-width="5" opacity=".6"/>
+ <circle cx="128" cy="174" r="12" fill="url(#symbol)" stroke="#F5F5FA" stroke-width="1.1"/>
+</g>
+</svg>

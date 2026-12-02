@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+  <title>Competitive trapezoid</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9146FF"/><stop offset=".24" stop-color="#54229B"/><stop offset=".57" stop-color="#24133E"/><stop offset=".79" stop-color="#142D4A"/><stop offset="1" stop-color="#008DAD"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 13H248L204 115H52Z" fill="#101014" stroke="#24133E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M13 16H243L201 112H55Z" fill="url(#rim)"/>
+  <path d="M21 21H235L197 107H59Z" fill="url(#metal)"/>
+  <path d="M33 29H223L190 99H66Z" fill="#101014"/>
+  <path d="M39 33H217L187 95H69Z" fill="url(#face)"/>
+  <path d="M39 33H217L205 58L58 73Z" fill="#F5F5FA" opacity=".10"/>
+  <path d="M33 29H223M66 99H190" fill="none" stroke="url(#light)" stroke-width="2"/>
+  <path d="M21 21H235M59 107H197" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1"/>
+  <path d="M39 33L69 95" fill="none" stroke="#D6ADFF" stroke-width="1.4"/>
+  <path d="M217 33L187 95" fill="none" stroke="#00D9FF" stroke-width="1.4"/>
+</svg>

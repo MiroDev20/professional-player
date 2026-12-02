@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Competitive single chevron</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9146FF"/><stop offset=".24" stop-color="#54229B"/><stop offset=".57" stop-color="#24133E"/><stop offset=".79" stop-color="#142D4A"/><stop offset="1" stop-color="#008DAD"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M24.00 22.00L155.00 128.00L24.00 234.00L101.00 234.00L232.00 128.00L101.00 22.00Z" fill="#101014"/>
+  <path d="M32.48 25.00L159.77 128.00L32.48 231.00L99.94 231.00L227.23 128.00L99.94 25.00Z" fill="url(#rim)"/>
+  <path d="M46.60 30.00L167.72 128.00L46.60 226.00L98.17 226.00L219.28 128.00L98.17 30.00Z" fill="url(#metal)"/>
+  <path d="M66.38 37.00L178.85 128.00L66.38 219.00L95.69 219.00L208.15 128.00L95.69 37.00Z" fill="#101014"/>
+  <path d="M72.04 39.00L182.03 128.00L72.04 217.00L94.98 217.00L204.97 128.00L94.98 39.00Z" fill="url(#face)"/>
+  <path d="M182.03 128.00L204.97 128.00L94.98 39.00L72.04 39.00Z" fill="#F5F5FA" opacity=".13"/>
+  <path d="M66.38 37.00L178.85 128.00L66.38 219.00L95.69 219.00L208.15 128.00L95.69 37.00Z" fill="none" stroke="url(#light)" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M46.60 30.00L167.72 128.00L46.60 226.00L98.17 226.00L219.28 128.00L98.17 30.00Z" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1" stroke-linejoin="round"/>
+</svg>

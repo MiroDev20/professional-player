@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Kairo — isotipo simplificado</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#FFFFFF"/><stop offset=".43" stop-color="#E5E6F5"/><stop offset=".58" stop-color="#9C9BB9"/><stop offset="1" stop-color="#F5F5FA"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1=".6" x2="1" y2=".4">
+      <stop stop-color="#9146FF"/><stop offset=".43" stop-color="#C04CFF"/><stop offset=".72" stop-color="#5633D7"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E4C7FF"/><stop offset=".45" stop-color="#645484"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <g id="cosmic-disc">
+    <circle cx="254" cy="256" r="201" fill="#0B1020" stroke="#19172B" stroke-width="10"/>
+    <circle cx="254" cy="256" r="182" fill="none" stroke="url(#orbit)" stroke-width="14" stroke-dasharray="320 38 190 40 360 196" transform="rotate(-37 254 256)"/>
+  </g>
+  <g id="orbital-ring" transform="rotate(-23 256 256)">
+    <ellipse cx="256" cy="256" rx="235" ry="89" fill="none" stroke="#111125" stroke-width="34"/>
+    <ellipse cx="256" cy="256" rx="235" ry="89" fill="none" stroke="url(#orbit)" stroke-width="23"/>
+    <ellipse cx="256" cy="256" rx="235" ry="89" fill="none" stroke="#F5F5FA" stroke-opacity=".68" stroke-width="4"/>
+  </g>
+  <g id="monogram" stroke-linejoin="miter">
+    <path d="M101 155 243 112 204 224 433 64 363 159 257 255 402 410 291 389 191 293 89 438 139 235 75 176Z" fill="#101014" stroke="#101014" stroke-width="16"/>
+    <path d="M101 155 243 112 204 224 433 64 363 159 257 255 402 410 291 389 191 293 89 438 139 235 75 176Z" fill="url(#bevel)" stroke="#C4B8E5" stroke-width="3"/>
+    <path d="M108 166 224 131 185 250 409 91 353 151 239 255 378 393 299 377 188 276 112 393 155 229 96 178Z" fill="url(#metal)" stroke="#141425" stroke-width="5"/>
+    <path d="M112 393 177 261 409 91 239 255 188 276Z" fill="#FFFFFF" opacity=".69"/>
+    <path d="M239 255 378 393 299 377 188 276Z" fill="#72748F" opacity=".46"/>
+    <path d="M299 377 378 393 332 364 239 255Z" fill="#00D9FF" opacity=".8"/>
+  </g>
+  <path id="sparkle" d="M428 116Q431 139 455 144Q431 148 428 173Q424 148 401 144Q424 139 428 116Z" fill="#F5F5FA" stroke="#9146FF" stroke-width="3"/>
+</svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Anillo segmentado competitivo de Kairo</title>
+<desc>Ocho segmentos metálicos y ocho conectores trapezoidales; centro y exterior transparentes.</desc>
+<defs>
+ <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="25" y1="256" x2="487" y2="256"><stop stop-color="#B42CFF"/><stop offset=".38" stop-color="#9146FF"/><stop offset=".50" stop-color="#8174FF"/><stop offset=".67" stop-color="#00BAF8"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+ <linearGradient id="rim-light" gradientUnits="userSpaceOnUse" x1="25" y1="256" x2="487" y2="256"><stop stop-color="#E6ACFF"/><stop offset=".4" stop-color="#BB77FF"/><stop offset=".55" stop-color="#A7A5FF"/><stop offset=".72" stop-color="#A2F5FF"/><stop offset="1" stop-color="#61EEFF"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".16" stop-color="#B9B6D0"/><stop offset=".34" stop-color="#74728D"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".52" stop-color="#302E43"/><stop offset="1" stop-color="#161522"/></linearGradient>
+ <linearGradient id="connector-metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#C4BDD7"/><stop offset=".2" stop-color="#79768F"/><stop offset=".48" stop-color="#3A384F"/><stop offset="1" stop-color="#171521"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".45" stop-color="#E5E3F1"/><stop offset="1" stop-color="#A5A1BA"/></linearGradient>
+</defs>
+<g id="segments" stroke-linejoin="round">
+ <g id="segment-01">
+  <path d="M281.976 31.498 A226 226 0 0 1 396.379 78.885 L370.912 111.017 A185 185 0 0 0 277.263 72.226 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M282.984 34.639 A223 223 0 0 1 393.446 80.393 L372.490 107.168 A189 189 0 0 0 278.870 68.389 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M283.638 38.751 A219 219 0 0 1 390.076 82.839 L375.382 101.816 A195 195 0 0 0 280.609 62.559 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M286.576 41.165 A217 217 0 0 1 386.291 82.468 L375.484 96.863 A199 199 0 0 0 284.039 58.985 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M285.096 37.933 A220 220 0 0 1 389.623 81.229" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M281.922 61.722 A196 196 0 0 1 375.046 100.295" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M281.261 66.678 A191 191 0 0 1 372.009 104.267" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M281.122 70.191 A187.5 187.5 0 0 1 369.623 106.849" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M280.854 72.173 A185.5 185.5 0 0 1 368.411 108.440" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-02">
+  <path d="M433.115 115.621 A226 226 0 0 1 480.502 230.024 L439.774 234.737 A185 185 0 0 0 400.983 141.088 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M431.607 118.554 A223 223 0 0 1 477.361 229.016 L443.611 233.130 A189 189 0 0 0 404.832 139.510 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M429.161 121.924 A219 219 0 0 1 473.249 228.362 L449.441 231.391 A195 195 0 0 0 410.184 136.618 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M429.532 125.709 A217 217 0 0 1 470.835 225.424 L453.015 227.961 A199 199 0 0 0 415.137 136.516 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M430.771 122.377 A220 220 0 0 1 474.067 226.904" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M411.705 136.954 A196 196 0 0 1 450.278 230.078" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M407.733 139.991 A191 191 0 0 1 445.322 230.739" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M405.151 142.377 A187.5 187.5 0 0 1 441.809 230.878" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M403.560 143.589 A185.5 185.5 0 0 1 439.827 231.146" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-03">
+  <path d="M480.502 281.976 A226 226 0 0 1 433.115 396.379 L400.983 370.912 A185 185 0 0 0 439.774 277.263 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M477.361 282.984 A223 223 0 0 1 431.607 393.446 L404.832 372.490 A189 189 0 0 0 443.611 278.870 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M473.249 283.638 A219 219 0 0 1 429.161 390.076 L410.184 375.382 A195 195 0 0 0 449.441 280.609 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M470.835 286.576 A217 217 0 0 1 429.532 386.291 L415.137 375.484 A199 199 0 0 0 453.015 284.039 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M474.067 285.096 A220 220 0 0 1 430.771 389.623" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M450.278 281.922 A196 196 0 0 1 411.705 375.046" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M445.322 281.261 A191 191 0 0 1 407.733 372.009" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M441.809 281.122 A187.5 187.5 0 0 1 405.151 369.623" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M439.827 280.854 A185.5 185.5 0 0 1 403.560 368.411" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-04">
+  <path d="M396.379 433.115 A226 226 0 0 1 281.976 480.502 L277.263 439.774 A185 185 0 0 0 370.912 400.983 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M393.446 431.607 A223 223 0 0 1 282.984 477.361 L278.870 443.611 A189 189 0 0 0 372.490 404.832 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M390.076 429.161 A219 219 0 0 1 283.638 473.249 L280.609 449.441 A195 195 0 0 0 375.382 410.184 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M386.291 429.532 A217 217 0 0 1 286.576 470.835 L284.039 453.015 A199 199 0 0 0 375.484 415.137 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M389.623 430.771 A220 220 0 0 1 285.096 474.067" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M375.046 411.705 A196 196 0 0 1 281.922 450.278" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M372.009 407.733 A191 191 0 0 1 281.261 445.322" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M369.623 405.151 A187.5 187.5 0 0 1 281.122 441.809" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M368.411 403.560 A185.5 185.5 0 0 1 280.854 439.827" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-05">
+  <path d="M230.024 480.502 A226 226 0 0 1 115.621 433.115 L141.088 400.983 A185 185 0 0 0 234.737 439.774 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M229.016 477.361 A223 223 0 0 1 118.554 431.607 L139.510 404.832 A189 189 0 0 0 233.130 443.611 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M228.362 473.249 A219 219 0 0 1 121.924 429.161 L136.618 410.184 A195 195 0 0 0 231.391 449.441 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M225.424 470.835 A217 217 0 0 1 125.709 429.532 L136.516 415.137 A199 199 0 0 0 227.961 453.015 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M226.904 474.067 A220 220 0 0 1 122.377 430.771" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M230.078 450.278 A196 196 0 0 1 136.954 411.705" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M230.739 445.322 A191 191 0 0 1 139.991 407.733" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M230.878 441.809 A187.5 187.5 0 0 1 142.377 405.151" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M231.146 439.827 A185.5 185.5 0 0 1 143.589 403.560" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-06">
+  <path d="M78.885 396.379 A226 226 0 0 1 31.498 281.976 L72.226 277.263 A185 185 0 0 0 111.017 370.912 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M80.393 393.446 A223 223 0 0 1 34.639 282.984 L68.389 278.870 A189 189 0 0 0 107.168 372.490 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M82.839 390.076 A219 219 0 0 1 38.751 283.638 L62.559 280.609 A195 195 0 0 0 101.816 375.382 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M82.468 386.291 A217 217 0 0 1 41.165 286.576 L58.985 284.039 A199 199 0 0 0 96.863 375.484 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M81.229 389.623 A220 220 0 0 1 37.933 285.096" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M100.295 375.046 A196 196 0 0 1 61.722 281.922" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M104.267 372.009 A191 191 0 0 1 66.678 281.261" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M106.849 369.623 A187.5 187.5 0 0 1 70.191 281.122" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M108.440 368.411 A185.5 185.5 0 0 1 72.173 280.854" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-07">
+  <path d="M31.498 230.024 A226 226 0 0 1 78.885 115.621 L111.017 141.088 A185 185 0 0 0 72.226 234.737 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M34.639 229.016 A223 223 0 0 1 80.393 118.554 L107.168 139.510 A189 189 0 0 0 68.389 233.130 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M38.751 228.362 A219 219 0 0 1 82.839 121.924 L101.816 136.618 A195 195 0 0 0 62.559 231.391 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M41.165 225.424 A217 217 0 0 1 82.468 125.709 L96.863 136.516 A199 199 0 0 0 58.985 227.961 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M37.933 226.904 A220 220 0 0 1 81.229 122.377" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M61.722 230.078 A196 196 0 0 1 100.295 136.954" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M66.678 230.739 A191 191 0 0 1 104.267 139.991" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M70.191 230.878 A187.5 187.5 0 0 1 106.849 142.377" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M72.173 231.146 A185.5 185.5 0 0 1 108.440 143.589" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+ <g id="segment-08">
+  <path d="M115.621 78.885 A226 226 0 0 1 230.024 31.498 L234.737 72.226 A185 185 0 0 0 141.088 111.017 Z" fill="#101014" stroke="#21152F" stroke-width="2.5"/>
+  <path d="M118.554 80.393 A223 223 0 0 1 229.016 34.639 L233.130 68.389 A189 189 0 0 0 139.510 107.168 Z" fill="url(#rim)" stroke="#29253A" stroke-width="1"/>
+  <path d="M121.924 82.839 A219 219 0 0 1 228.362 38.751 L231.391 62.559 A195 195 0 0 0 136.618 101.816 Z" fill="url(#metal)" stroke="#221B36" stroke-width="1.6"/>
+  <path d="M125.709 82.468 A217 217 0 0 1 225.424 41.165 L227.961 58.985 A199 199 0 0 0 136.516 96.863 Z" fill="url(#metal)" stroke="url(#rim-light)" stroke-width="1.1"/>
+  <path d="M122.377 81.229 A220 220 0 0 1 226.904 37.933" fill="none" stroke="url(#rim-light)" stroke-width="2.3"/>
+  <path d="M136.954 100.295 A196 196 0 0 1 230.078 61.722" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M139.991 104.267 A191 191 0 0 1 230.739 66.678" fill="none" stroke="#101014" stroke-width="3.5"/>
+  <path d="M142.377 106.849 A187.5 187.5 0 0 1 230.878 70.191" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M143.589 108.440 A185.5 185.5 0 0 1 231.146 72.173" fill="none" stroke="url(#rim-light)" stroke-width=".8" opacity=".75"/>
+ </g>
+</g>
+<g id="connectors" stroke-linejoin="round">
+ <g id="connector-01" transform="rotate(0 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-02" transform="rotate(45 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-03" transform="rotate(90 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-04" transform="rotate(135 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-05" transform="rotate(180 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-06" transform="rotate(225 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-07" transform="rotate(270 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+ <g id="connector-08" transform="rotate(315 256 256)">
+  <path d="M239 19H273L284 32L271 68H241L228 32Z" fill="#101014" stroke="#2B1940" stroke-width="2"/>
+  <path d="M241 23H271L279 33L268 64H244L233 33Z" fill="#2D263C" stroke="#58436D" stroke-width="1.2"/>
+  <path d="M243 27H269L275 34L265 59H247L237 34Z" fill="url(#connector-metal)" stroke="#B879FF" stroke-width="1.8"/>
+  <path d="M244 30H268L271 34L268 39H244L241 34Z" fill="url(#silver)" stroke="#F5F5FA" stroke-width=".6"/>
+  <path d="M247 61H265" fill="none" stroke="#151321" stroke-width="1.5"/>
+ </g>
+</g>
+</svg>

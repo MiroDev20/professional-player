@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="96" viewBox="0 0 512 96">
+  <title>Barra de progreso competitiva de Kairo</title>
+  <desc>Barra HUD segmentada decorativa. El ancho del rectángulo progress-clip controla el relleno; el ejemplo muestra siete de diez segmentos.</desc>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="12" y1="48" x2="500" y2="48"><stop stop-color="#C125FF"/><stop offset=".44" stop-color="#9146FF"/><stop offset=".72" stop-color="#6265EA"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".14" stop-color="#A9A6C4"/><stop offset=".4" stop-color="#56536D"/><stop offset=".55" stop-color="#1D1C2A"/><stop offset=".83" stop-color="#343246"/><stop offset="1" stop-color="#9694AC"/></linearGradient>
+    <linearGradient id="track" x2="1" y2="1"><stop stop-color="#24133E"/><stop offset=".5" stop-color="#101014"/><stop offset="1" stop-color="#102A36"/></linearGradient>
+    <linearGradient id="slot" x2="0" y2="1"><stop stop-color="#393249"/><stop offset=".48" stop-color="#1D1A2D"/><stop offset="1" stop-color="#29283C"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#F5F5FA" stop-opacity=".85"/><stop offset=".32" stop-color="#F5F5FA" stop-opacity=".18"/><stop offset=".56" stop-color="#101014" stop-opacity=".03"/><stop offset="1" stop-color="#101014" stop-opacity=".55"/></linearGradient>
+    <clipPath id="fill-clip"><rect id="progress-clip" x="35" y="24" width="309.4" height="48"/></clipPath>
+  </defs>
+  <g id="metallic-frame" stroke-linejoin="round">
+    <path d="M34 9H478L505 36V60L478 87H34L7 60V36Z" fill="#101014" stroke="#24133E" stroke-width="4"/>
+    <path d="M35 11H477L503 37V59L477 85H35L9 59V37Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M39 20H473L493 40V56L473 76H39L19 56V40Z" fill="url(#track)" stroke="url(#rim)" stroke-width="1.8"/>
+    <path d="M13 38L36 15H151M361 81H476L499 58" fill="none" stroke="#F5F5FA" stroke-width="1.3" opacity=".8"/>
+    <path d="M13 58L36 81H151M361 15H476L499 38" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g id="empty-segments" fill="url(#slot)" stroke="#77718F" stroke-opacity=".6" stroke-width=".9">
+    <path d="M48.0 29H77.0L64.0 67H35.0Z"/>
+    <path d="M92.2 29H121.2L108.2 67H79.2Z"/>
+    <path d="M136.4 29H165.4L152.4 67H123.4Z"/>
+    <path d="M180.6 29H209.6L196.6 67H167.6Z"/>
+    <path d="M224.8 29H253.8L240.8 67H211.8Z"/>
+    <path d="M269.0 29H298.0L285.0 67H256.0Z"/>
+    <path d="M313.2 29H342.2L329.2 67H300.2Z"/>
+    <path d="M357.4 29H386.4L373.4 67H344.4Z"/>
+    <path d="M401.6 29H430.6L417.6 67H388.6Z"/>
+    <path d="M445.8 29H474.8L461.8 67H432.8Z"/>
+  </g>
+  <g id="progress-fill" clip-path="url(#fill-clip)">
+    <g id="segment-01">
+      <path d="M48.0 29H77.0L64.0 67H35.0Z" fill="#C125FF" stroke="#C125FF" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M48.0 29H77.0L64.0 67H35.0Z" fill="url(#shine)" stroke="#C125FF" stroke-width="1.3"/>
+      <path d="M49.0 30H75.0M36.0 65L48.0 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-02">
+      <path d="M92.2 29H121.2L108.2 67H79.2Z" fill="#B42CFF" stroke="#B42CFF" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M92.2 29H121.2L108.2 67H79.2Z" fill="url(#shine)" stroke="#B42CFF" stroke-width="1.3"/>
+      <path d="M93.2 30H119.2M80.2 65L92.2 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-03">
+      <path d="M136.4 29H165.4L152.4 67H123.4Z" fill="#A536FF" stroke="#A536FF" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M136.4 29H165.4L152.4 67H123.4Z" fill="url(#shine)" stroke="#A536FF" stroke-width="1.3"/>
+      <path d="M137.4 30H163.4M124.4 65L136.4 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-04">
+      <path d="M180.6 29H209.6L196.6 67H167.6Z" fill="#9146FF" stroke="#9146FF" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M180.6 29H209.6L196.6 67H167.6Z" fill="url(#shine)" stroke="#9146FF" stroke-width="1.3"/>
+      <path d="M181.6 30H207.6M168.6 65L180.6 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-05">
+      <path d="M224.8 29H253.8L240.8 67H211.8Z" fill="#7956F4" stroke="#7956F4" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M224.8 29H253.8L240.8 67H211.8Z" fill="url(#shine)" stroke="#7956F4" stroke-width="1.3"/>
+      <path d="M225.8 30H251.8M212.8 65L224.8 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-06">
+      <path d="M269.0 29H298.0L285.0 67H256.0Z" fill="#6265EA" stroke="#6265EA" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M269.0 29H298.0L285.0 67H256.0Z" fill="url(#shine)" stroke="#6265EA" stroke-width="1.3"/>
+      <path d="M270.0 30H296.0M257.0 65L269.0 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-07">
+      <path d="M313.2 29H342.2L329.2 67H300.2Z" fill="#427CF2" stroke="#427CF2" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M313.2 29H342.2L329.2 67H300.2Z" fill="url(#shine)" stroke="#427CF2" stroke-width="1.3"/>
+      <path d="M314.2 30H340.2M301.2 65L313.2 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-08">
+      <path d="M357.4 29H386.4L373.4 67H344.4Z" fill="#239CEB" stroke="#239CEB" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M357.4 29H386.4L373.4 67H344.4Z" fill="url(#shine)" stroke="#239CEB" stroke-width="1.3"/>
+      <path d="M358.4 30H384.4M345.4 65L357.4 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-09">
+      <path d="M401.6 29H430.6L417.6 67H388.6Z" fill="#10BDF4" stroke="#10BDF4" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M401.6 29H430.6L417.6 67H388.6Z" fill="url(#shine)" stroke="#10BDF4" stroke-width="1.3"/>
+      <path d="M402.6 30H428.6M389.6 65L401.6 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+    <g id="segment-10">
+      <path d="M445.8 29H474.8L461.8 67H432.8Z" fill="#00D9FF" stroke="#00D9FF" stroke-width="3" stroke-opacity=".3"/>
+      <path d="M445.8 29H474.8L461.8 67H432.8Z" fill="url(#shine)" stroke="#00D9FF" stroke-width="1.3"/>
+      <path d="M446.8 30H472.8M433.8 65L445.8 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/>
+    </g>
+  </g>
+  <g id="frame-accents" fill="url(#rim)">
+    <path d="M42 13H92L87 17H38Z M420 79H470L474 83H416Z"/>
+    <path d="M208 12H219L215 17H204Z M224 12H235L231 17H220Z M240 12H251L247 17H236Z"/>
+    <path d="M262 79H273L269 84H258Z M278 79H289L285 84H274Z M294 79H305L301 84H290Z"/>
+  </g>
+</svg>

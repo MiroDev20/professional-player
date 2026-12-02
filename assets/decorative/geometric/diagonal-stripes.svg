@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+  <title>Competitive diagonal stripes</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="face" x1="14" y1="15" x2="242" y2="113" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9146FF"/><stop offset=".24" stop-color="#54229B"/><stop offset=".57" stop-color="#24133E"/><stop offset=".79" stop-color="#142D4A"/><stop offset="1" stop-color="#008DAD"/>
+    </linearGradient>
+    <linearGradient id="light" x1="14" y1="0" x2="242" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M63 14L117 14L63 114L9 114Z" fill="#101014"/>
+  <path d="M64 17L112 17L61 111L14 111Z" fill="url(#rim)"/>
+  <path d="M66 22L105 22L59 106L21 106Z" fill="url(#metal)"/>
+  <path d="M69 29L95 29L56 99L31 99Z" fill="#101014"/>
+  <path d="M70 32L91 32L55 96L35 96Z" fill="url(#face)"/>
+  <path d="M70 32L91 32L71 53L50 69Z" fill="#F5F5FA" opacity=".12"/>
+  <path d="M69 29H95L56 99H31" fill="none" stroke="url(#light)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M66 22H105M21 106H59" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1"/>
+  <path d="M125 14L179 14L125 114L71 114Z" fill="#101014"/>
+  <path d="M126 17L174 17L123 111L76 111Z" fill="url(#rim)"/>
+  <path d="M128 22L167 22L121 106L83 106Z" fill="url(#metal)"/>
+  <path d="M131 29L157 29L118 99L93 99Z" fill="#101014"/>
+  <path d="M132 32L153 32L117 96L97 96Z" fill="url(#face)"/>
+  <path d="M132 32L153 32L133 53L112 69Z" fill="#F5F5FA" opacity=".12"/>
+  <path d="M131 29H157L118 99H93" fill="none" stroke="url(#light)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M128 22H167M83 106H121" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1"/>
+  <path d="M187 14L241 14L187 114L133 114Z" fill="#101014"/>
+  <path d="M188 17L236 17L185 111L138 111Z" fill="url(#rim)"/>
+  <path d="M190 22L229 22L183 106L145 106Z" fill="url(#metal)"/>
+  <path d="M193 29L219 29L180 99L155 99Z" fill="#101014"/>
+  <path d="M194 32L215 32L179 96L159 96Z" fill="url(#face)"/>
+  <path d="M194 32L215 32L195 53L174 69Z" fill="#F5F5FA" opacity=".12"/>
+  <path d="M193 29H219L180 99H155" fill="none" stroke="url(#light)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M190 22H229M145 106H183" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Indicador circular competitivo de Kairo</title>
+  <desc>Indicador decorativo estático al 75%. Modificar stroke-dasharray del grupo de arcos de avance en línea: longitud total 571.769863; primer valor igual a la longitud total multiplicada por la fracción de avance.</desc>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="15" y1="128" x2="241" y2="128"><stop stop-color="#C125FF"/><stop offset=".48" stop-color="#9146FF"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".16" stop-color="#B8B4CE"/><stop offset=".43" stop-color="#514D67"/><stop offset=".53" stop-color="#1D1C2A"/><stop offset=".82" stop-color="#45435A"/><stop offset="1" stop-color="#A3A1BB"/></linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24133E"/><stop offset=".5" stop-color="#101014"/><stop offset="1" stop-color="#102A36"/></linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="38" y1="128" x2="218" y2="128"><stop stop-color="#F0C3FF"/><stop offset=".45" stop-color="#C18AFF"/><stop offset="1" stop-color="#BDF7FF"/></linearGradient>
+  </defs>
+  <g id="metallic-frame" fill="none">
+    <circle cx="128" cy="128" r="110" stroke="#101014" stroke-width="17"/>
+    <circle cx="128" cy="128" r="110" stroke="url(#rim)" stroke-width="14"/>
+    <circle cx="128" cy="128" r="110" stroke="url(#metal)" stroke-width="10"/>
+    <circle cx="128" cy="128" r="115.5" stroke="url(#light)" stroke-width="1.2"/>
+    <circle cx="128" cy="128" r="104" stroke="url(#rim)" stroke-width="1.8"/>
+    <circle cx="128" cy="128" r="91" stroke="#101014" stroke-width="24"/>
+    <circle cx="128" cy="128" r="91" stroke="url(#track)" stroke-width="20"/>
+    <circle cx="128" cy="128" r="81" stroke="#605A78" stroke-width="1"/>
+    <circle cx="128" cy="128" r="75" stroke="url(#rim)" stroke-opacity=".65" stroke-width="1.2" stroke-dasharray="29 5"/>
+  </g>
+  <g id="progress-fill" fill="none" transform="rotate(-90 128 128)" stroke-dasharray="428.827397 571.769863" stroke-linecap="butt">
+    <circle cx="128" cy="128" r="91" stroke="url(#rim)" stroke-width="20" opacity=".22"/>
+    <circle cx="128" cy="128" r="91" stroke="url(#rim)" stroke-width="16"/>
+    <circle cx="128" cy="128" r="91" stroke="url(#light)" stroke-width="2.2" opacity=".9"/>
+  </g>
+  <g id="scale-ticks" stroke-linecap="butt">
+    <path d="M128.00 61.00L128.00 55.00" stroke="url(#light)" stroke-width="2"/>
+    <path d="M137.14 58.60L137.53 55.62" stroke="#746C91" stroke-width="1"/>
+    <path d="M146.12 60.39L146.89 57.49" stroke="#746C91" stroke-width="1"/>
+    <path d="M154.79 63.33L155.94 60.56" stroke="#746C91" stroke-width="1"/>
+    <path d="M163.00 67.38L164.50 64.78" stroke="#746C91" stroke-width="1"/>
+    <path d="M170.61 72.47L172.44 70.09" stroke="#746C91" stroke-width="1"/>
+    <path d="M175.38 80.62L179.62 76.38" stroke="url(#light)" stroke-width="2"/>
+    <path d="M183.53 85.39L185.91 83.56" stroke="#746C91" stroke-width="1"/>
+    <path d="M188.62 93.00L191.22 91.50" stroke="#746C91" stroke-width="1"/>
+    <path d="M192.67 101.21L195.44 100.06" stroke="#746C91" stroke-width="1"/>
+    <path d="M195.61 109.88L198.51 109.11" stroke="#746C91" stroke-width="1"/>
+    <path d="M197.40 118.86L200.38 118.47" stroke="#746C91" stroke-width="1"/>
+    <path d="M195.00 128.00L201.00 128.00" stroke="url(#light)" stroke-width="2"/>
+    <path d="M197.40 137.14L200.38 137.53" stroke="#746C91" stroke-width="1"/>
+    <path d="M195.61 146.12L198.51 146.89" stroke="#746C91" stroke-width="1"/>
+    <path d="M192.67 154.79L195.44 155.94" stroke="#746C91" stroke-width="1"/>
+    <path d="M188.62 163.00L191.22 164.50" stroke="#746C91" stroke-width="1"/>
+    <path d="M183.53 170.61L185.91 172.44" stroke="#746C91" stroke-width="1"/>
+    <path d="M175.38 175.38L179.62 179.62" stroke="url(#light)" stroke-width="2"/>
+    <path d="M170.61 183.53L172.44 185.91" stroke="#746C91" stroke-width="1"/>
+    <path d="M163.00 188.62L164.50 191.22" stroke="#746C91" stroke-width="1"/>
+    <path d="M154.79 192.67L155.94 195.44" stroke="#746C91" stroke-width="1"/>
+    <path d="M146.12 195.61L146.89 198.51" stroke="#746C91" stroke-width="1"/>
+    <path d="M137.14 197.40L137.53 200.38" stroke="#746C91" stroke-width="1"/>
+    <path d="M128.00 195.00L128.00 201.00" stroke="url(#light)" stroke-width="2"/>
+    <path d="M118.86 197.40L118.47 200.38" stroke="#746C91" stroke-width="1"/>
+    <path d="M109.88 195.61L109.11 198.51" stroke="#746C91" stroke-width="1"/>
+    <path d="M101.21 192.67L100.06 195.44" stroke="#746C91" stroke-width="1"/>
+    <path d="M93.00 188.62L91.50 191.22" stroke="#746C91" stroke-width="1"/>
+    <path d="M85.39 183.53L83.56 185.91" stroke="#746C91" stroke-width="1"/>
+    <path d="M80.62 175.38L76.38 179.62" stroke="url(#light)" stroke-width="2"/>
+    <path d="M72.47 170.61L70.09 172.44" stroke="#746C91" stroke-width="1"/>
+    <path d="M67.38 163.00L64.78 164.50" stroke="#746C91" stroke-width="1"/>
+    <path d="M63.33 154.79L60.56 155.94" stroke="#746C91" stroke-width="1"/>
+    <path d="M60.39 146.12L57.49 146.89" stroke="#746C91" stroke-width="1"/>
+    <path d="M58.60 137.14L55.62 137.53" stroke="#746C91" stroke-width="1"/>
+    <path d="M61.00 128.00L55.00 128.00" stroke="url(#light)" stroke-width="2"/>
+    <path d="M58.60 118.86L55.62 118.47" stroke="#746C91" stroke-width="1"/>
+    <path d="M60.39 109.88L57.49 109.11" stroke="#746C91" stroke-width="1"/>
+    <path d="M63.33 101.21L60.56 100.06" stroke="#746C91" stroke-width="1"/>
+    <path d="M67.38 93.00L64.78 91.50" stroke="#746C91" stroke-width="1"/>
+    <path d="M72.47 85.39L70.09 83.56" stroke="#746C91" stroke-width="1"/>
+    <path d="M80.62 80.62L76.38 76.38" stroke="url(#light)" stroke-width="2"/>
+    <path d="M85.39 72.47L83.56 70.09" stroke="#746C91" stroke-width="1"/>
+    <path d="M93.00 67.38L91.50 64.78" stroke="#746C91" stroke-width="1"/>
+    <path d="M101.21 63.33L100.06 60.56" stroke="#746C91" stroke-width="1"/>
+    <path d="M109.88 60.39L109.11 57.49" stroke="#746C91" stroke-width="1"/>
+    <path d="M118.86 58.60L118.47 55.62" stroke="#746C91" stroke-width="1"/>
+  </g>
+  <g id="cardinal-markers" stroke-linejoin="round">
+    <g id="marker-1" transform="rotate(0 128 128)">
+      <path d="M117 8H139L145 16L139 29H117L111 16Z" fill="#101014" stroke="url(#rim)" stroke-width="1.5"/>
+      <path d="M119 11H137L140 16L136 25H120L116 16Z" fill="url(#metal)" stroke="#77718F" stroke-width=".8"/>
+      <path d="M120 12H136L138 15H118Z" fill="#F5F5FA" opacity=".9"/>
+    </g>
+    <g id="marker-2" transform="rotate(90 128 128)">
+      <path d="M117 8H139L145 16L139 29H117L111 16Z" fill="#101014" stroke="url(#rim)" stroke-width="1.5"/>
+      <path d="M119 11H137L140 16L136 25H120L116 16Z" fill="url(#metal)" stroke="#77718F" stroke-width=".8"/>
+      <path d="M120 12H136L138 15H118Z" fill="#F5F5FA" opacity=".9"/>
+    </g>
+    <g id="marker-3" transform="rotate(180 128 128)">
+      <path d="M117 8H139L145 16L139 29H117L111 16Z" fill="#101014" stroke="url(#rim)" stroke-width="1.5"/>
+      <path d="M119 11H137L140 16L136 25H120L116 16Z" fill="url(#metal)" stroke="#77718F" stroke-width=".8"/>
+      <path d="M120 12H136L138 15H118Z" fill="#F5F5FA" opacity=".9"/>
+    </g>
+    <g id="marker-4" transform="rotate(270 128 128)">
+      <path d="M117 8H139L145 16L139 29H117L111 16Z" fill="#101014" stroke="url(#rim)" stroke-width="1.5"/>
+      <path d="M119 11H137L140 16L136 25H120L116 16Z" fill="url(#metal)" stroke="#77718F" stroke-width=".8"/>
+      <path d="M120 12H136L138 15H118Z" fill="#F5F5FA" opacity=".9"/>
+    </g>
+  </g>
+</svg>

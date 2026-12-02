@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="96" viewBox="0 0 512 96">
+<title>Barra de energía competitiva de Kairo</title>
+<desc>Indicador decorativo de energía. El ancho de energy-clip (0 a 392) controla el relleno; ejemplo con seis de ocho segmentos activos.</desc>
+<defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="12" y1="48" x2="500" y2="48"><stop stop-color="#C125FF"/><stop offset=".44" stop-color="#9146FF"/><stop offset=".72" stop-color="#6265EA"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#F5F5FA"/><stop offset=".14" stop-color="#A9A6C4"/><stop offset=".4" stop-color="#56536D"/><stop offset=".55" stop-color="#1D1C2A"/><stop offset=".83" stop-color="#343246"/><stop offset="1" stop-color="#9694AC"/></linearGradient>
+    <linearGradient id="track" x2="1" y2="1"><stop stop-color="#24133E"/><stop offset=".5" stop-color="#101014"/><stop offset="1" stop-color="#102A36"/></linearGradient>
+    <linearGradient id="slot" x2="0" y2="1"><stop stop-color="#393249"/><stop offset=".48" stop-color="#1D1A2D"/><stop offset="1" stop-color="#29283C"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#F5F5FA" stop-opacity=".85"/><stop offset=".32" stop-color="#F5F5FA" stop-opacity=".18"/><stop offset=".56" stop-color="#101014" stop-opacity=".03"/><stop offset="1" stop-color="#101014" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".48" stop-color="#D8F8FF"/><stop offset="1" stop-color="#00D9FF"/></linearGradient>
+<clipPath id="energy-fill-clip"><rect id="energy-clip" x="84" y="25" width="294" height="46"/></clipPath></defs>
+<g id="metallic-frame" stroke-linejoin="round">
+<path d="M34 9H478L505 36V60L478 87H34L7 60V36Z" fill="#101014" stroke="#24133E" stroke-width="4"/>
+<path d="M35 11H477L503 37V59L477 85H35L9 59V37Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+<path d="M39 20H473L493 40V56L473 76H39L19 56V40Z" fill="url(#track)" stroke="url(#rim)" stroke-width="1.8"/>
+<path d="M13 38L36 15H151M361 81H476L499 58" fill="none" stroke="#F5F5FA" stroke-width="1.3" opacity=".8"/>
+<path d="M13 58L36 81H151M361 15H476L499 38" fill="none" stroke="url(#rim)" stroke-width="2"/>
+</g>
+<g id="energy-emblem">
+<path d="M35 23H69L83 36L70 73H35L22 55V40Z" fill="#18162B" stroke="#9146FF" stroke-width="1.5"/>
+<path d="M39 27H66L76 37L65 69H38L27 53V42Z" fill="url(#track)" stroke="#00D9FF" stroke-opacity=".6"/>
+<path d="M54 29L36 51H49L44 67L66 43H53L60 29Z" fill="#00D9FF" stroke="#00D9FF" stroke-width="4" stroke-opacity=".22" stroke-linejoin="round"/>
+<path id="lightning-symbol" d="M54 29L36 51H49L44 67L66 43H53L60 29Z" fill="url(#bolt)" stroke="#F5F5FA" stroke-width=".8" stroke-linejoin="round"/>
+</g>
+<g id="empty-segments" fill="url(#slot)" stroke="#77718F" stroke-opacity=".6" stroke-width=".9"><path d="M97 29H131L118 67H84Z"/><path d="M146 29H180L167 67H133Z"/><path d="M195 29H229L216 67H182Z"/><path d="M244 29H278L265 67H231Z"/><path d="M293 29H327L314 67H280Z"/><path d="M342 29H376L363 67H329Z"/><path d="M391 29H425L412 67H378Z"/><path d="M440 29H474L461 67H427Z"/></g>
+<g id="energy-fill" clip-path="url(#energy-fill-clip)">
+<g id="energy-segment-01"><path d="M97 29H131L118 67H84Z" fill="#9146FF" stroke="#9146FF" stroke-width="3" stroke-opacity=".3"/><path d="M97 29H131L118 67H84Z" fill="url(#shine)" stroke="#9146FF" stroke-width="1.3"/><path d="M98 30H129M85 65L97 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-02"><path d="M146 29H180L167 67H133Z" fill="#7956F4" stroke="#7956F4" stroke-width="3" stroke-opacity=".3"/><path d="M146 29H180L167 67H133Z" fill="url(#shine)" stroke="#7956F4" stroke-width="1.3"/><path d="M147 30H178M134 65L146 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-03"><path d="M195 29H229L216 67H182Z" fill="#6265EA" stroke="#6265EA" stroke-width="3" stroke-opacity=".3"/><path d="M195 29H229L216 67H182Z" fill="url(#shine)" stroke="#6265EA" stroke-width="1.3"/><path d="M196 30H227M183 65L195 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-04"><path d="M244 29H278L265 67H231Z" fill="#427CF2" stroke="#427CF2" stroke-width="3" stroke-opacity=".3"/><path d="M244 29H278L265 67H231Z" fill="url(#shine)" stroke="#427CF2" stroke-width="1.3"/><path d="M245 30H276M232 65L244 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-05"><path d="M293 29H327L314 67H280Z" fill="#239CEB" stroke="#239CEB" stroke-width="3" stroke-opacity=".3"/><path d="M293 29H327L314 67H280Z" fill="url(#shine)" stroke="#239CEB" stroke-width="1.3"/><path d="M294 30H325M281 65L293 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-06"><path d="M342 29H376L363 67H329Z" fill="#10BDF4" stroke="#10BDF4" stroke-width="3" stroke-opacity=".3"/><path d="M342 29H376L363 67H329Z" fill="url(#shine)" stroke="#10BDF4" stroke-width="1.3"/><path d="M343 30H374M330 65L342 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-07"><path d="M391 29H425L412 67H378Z" fill="#08CCF8" stroke="#08CCF8" stroke-width="3" stroke-opacity=".3"/><path d="M391 29H425L412 67H378Z" fill="url(#shine)" stroke="#08CCF8" stroke-width="1.3"/><path d="M392 30H423M379 65L391 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+<g id="energy-segment-08"><path d="M440 29H474L461 67H427Z" fill="#00D9FF" stroke="#00D9FF" stroke-width="3" stroke-opacity=".3"/><path d="M440 29H474L461 67H427Z" fill="url(#shine)" stroke="#00D9FF" stroke-width="1.3"/><path d="M441 30H472M428 65L440 31" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".9"/></g>
+</g><g id="frame-accents" fill="url(#rim)"><path d="M42 13H92L87 17H38Z M420 79H470L474 83H416Z"/><path d="M208 12H219L215 17H204Z M224 12H235L231 17H220Z M240 12H251L247 17H236Z"/><path d="M262 79H273L269 84H258Z M278 79H289L285 84H274Z M294 79H305L301 84H290Z"/></g></svg>

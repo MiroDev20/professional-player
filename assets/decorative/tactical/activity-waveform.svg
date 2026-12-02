@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 512 128">
+  <title>Onda de actividad de Kairo</title>
+  <desc>Indicador HUD decorativo con una onda continua ficticia y marco metálico.</desc>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="12" y1="64" x2="500" y2="64">
+      <stop stop-color="#B42CFF"/><stop offset=".42" stop-color="#9146FF"/><stop offset=".72" stop-color="#6265EA"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".12" stop-color="#A9A6C4"/><stop offset=".38" stop-color="#56536D"/><stop offset=".54" stop-color="#1D1C2A"/><stop offset=".85" stop-color="#343246"/><stop offset="1" stop-color="#9694AC"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#24133E"/><stop offset=".5" stop-color="#101014"/><stop offset="1" stop-color="#102A36"/>
+    </linearGradient>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="42" y1="64" x2="470" y2="64">
+      <stop stop-color="#B42CFF" stop-opacity=".15"/><stop offset=".16" stop-color="#E9B5FF"/><stop offset=".43" stop-color="#F5F5FA"/><stop offset=".64" stop-color="#D8B9FF"/><stop offset=".82" stop-color="#CBFAFF"/><stop offset="1" stop-color="#00D9FF" stop-opacity=".15"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H24" fill="none" stroke="#A9A6C4" stroke-width=".6" opacity=".16"/></pattern>
+    <clipPath id="panel-clip"><path d="M38 24H474L492 42V86L474 104H38L20 86V42Z"/></clipPath>
+    <filter id="glow" x="-10%" y="-45%" width="120%" height="190%"><feGaussianBlur stdDeviation="3.3"/></filter>
+    <path id="wave-path" d="M39 64H112L124 59L136 64H174L188 49L204 78L222 23L242 99L258 43L275 72L290 55L302 64H330L342 58L354 64H473"/>
+  </defs>
+  <g id="metallic-frame" stroke-linejoin="round">
+    <path d="M33 13H479L504 38V90L479 115H33L8 90V38Z" fill="#101014" stroke="#24133E" stroke-width="4"/>
+    <path d="M33 15H479L502 38V90L479 113H33L10 90V38Z" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M38 24H474L492 42V86L474 104H38L20 86V42Z" fill="url(#panel)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M13 42L35 19H156M356 109H477L499 87" fill="none" stroke="#F5F5FA" stroke-width="1.2" opacity=".75"/>
+    <path d="M16 88L35 109H168M344 19H477L496 40" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g id="background-grid" clip-path="url(#panel-clip)">
+    <rect x="20" y="24" width="472" height="80" fill="url(#grid)"/>
+    <path d="M30 64H482" stroke="url(#rim)" stroke-width=".7" opacity=".35" stroke-dasharray="4 5"/>
+  </g>
+  <g id="activity-trace" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wave-path" stroke="url(#rim)" stroke-width="10" opacity=".65" filter="url(#glow)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wave-path" stroke="url(#rim)" stroke-width="5" opacity=".8"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wave-path" stroke="url(#trace)" stroke-width="2.5"/>
+  </g>
+  <g id="frame-accents" fill="url(#rim)">
+    <path d="M39 15H85L80 20H34Z M427 108H478L473 113H422Z"/>
+    <path d="M45 95H53L49 100H41Z M57 95H65L61 100H53Z M69 95H77L73 100H65Z" opacity=".8"/>
+    <path d="M435 28H443L439 33H431Z M447 28H455L451 33H443Z M459 28H467L463 33H455Z" opacity=".8"/>
+  </g>
+</svg>

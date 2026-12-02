@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Kairo — Diagonal line pattern</title>
+  <desc>Seamless transparent diagonal texture, with violet and cyan highlights at low contrast.</desc>
+  <defs>
+    <linearGradient id="diagonal-color" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="256" y2="0">
+      <stop offset="0" stop-color="#9146FF"/><stop offset=".5" stop-color="#00D9FF"/><stop offset="1" stop-color="#9146FF"/>
+    </linearGradient>
+    <clipPath id="tile-boundary"><rect width="256" height="256"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile-boundary)" fill="none" stroke="url(#diagonal-color)">
+    <path id="soft-halo" d="M -336 320 L 48 -64 M -320 320 L 64 -64 M -304 320 L 80 -64 M -288 320 L 96 -64 M -272 320 L 112 -64 M -256 320 L 128 -64 M -240 320 L 144 -64 M -224 320 L 160 -64 M -208 320 L 176 -64 M -192 320 L 192 -64 M -176 320 L 208 -64 M -160 320 L 224 -64 M -144 320 L 240 -64 M -128 320 L 256 -64 M -112 320 L 272 -64 M -96 320 L 288 -64 M -80 320 L 304 -64 M -64 320 L 320 -64 M -48 320 L 336 -64 M -32 320 L 352 -64 M -16 320 L 368 -64 M 0 320 L 384 -64 M 16 320 L 400 -64 M 32 320 L 416 -64 M 48 320 L 432 -64 M 64 320 L 448 -64 M 80 320 L 464 -64 M 96 320 L 480 -64 M 112 320 L 496 -64 M 128 320 L 512 -64 M 144 320 L 528 -64 M 160 320 L 544 -64 M 176 320 L 560 -64 M 192 320 L 576 -64 M 208 320 L 592 -64 M 224 320 L 608 -64" stroke-width="3.5" stroke-opacity=".06"/>
+    <path id="line-core" d="M -336 320 L 48 -64 M -320 320 L 64 -64 M -304 320 L 80 -64 M -288 320 L 96 -64 M -272 320 L 112 -64 M -256 320 L 128 -64 M -240 320 L 144 -64 M -224 320 L 160 -64 M -208 320 L 176 -64 M -192 320 L 192 -64 M -176 320 L 208 -64 M -160 320 L 224 -64 M -144 320 L 240 -64 M -128 320 L 256 -64 M -112 320 L 272 -64 M -96 320 L 288 -64 M -80 320 L 304 -64 M -64 320 L 320 -64 M -48 320 L 336 -64 M -32 320 L 352 -64 M -16 320 L 368 -64 M 0 320 L 384 -64 M 16 320 L 400 -64 M 32 320 L 416 -64 M 48 320 L 432 -64 M 64 320 L 448 -64 M 80 320 L 464 -64 M 96 320 L 480 -64 M 112 320 L 496 -64 M 128 320 L 512 -64 M 144 320 L 528 -64 M 160 320 L 544 -64 M 176 320 L 560 -64 M 192 320 L 576 -64 M 208 320 L 592 -64 M 224 320 L 608 -64" stroke-width="1.1" stroke-opacity=".36"/>
+  </g>
+</svg>

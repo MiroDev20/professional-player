@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256" role="img" aria-labelledby="title desc">
+<title id="title">Kairo — parallel speed lines</title><desc id="desc">Six independent horizontal neon speed trails in purple and cyan.</desc>
+<defs>
+<radialGradient id="purple-halo"><stop offset="0" stop-color="#9b00ff" stop-opacity=".75"/><stop offset=".25" stop-color="#9b00ff" stop-opacity=".48"/><stop offset=".58" stop-color="#9b00ff" stop-opacity=".17"/><stop offset="1" stop-color="#9b00ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="purple-beam" cx="58%" cy="50%" r="55%"><stop offset="0" stop-color="#fff0ff"/><stop offset=".22" stop-color="#e142ff"/><stop offset=".55" stop-color="#9b00ff" stop-opacity=".9"/><stop offset="1" stop-color="#9b00ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="purple-core"><stop stop-color="#9b00ff" stop-opacity="0"/><stop offset=".3" stop-color="#e142ff" stop-opacity=".6"/><stop offset=".58" stop-color="#fff0ff"/><stop offset=".74" stop-color="#e142ff"/><stop offset="1" stop-color="#9b00ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="cyan-halo"><stop offset="0" stop-color="#007bff" stop-opacity=".75"/><stop offset=".25" stop-color="#007bff" stop-opacity=".48"/><stop offset=".58" stop-color="#007bff" stop-opacity=".17"/><stop offset="1" stop-color="#007bff" stop-opacity="0"/></radialGradient>
+<radialGradient id="cyan-beam" cx="58%" cy="50%" r="55%"><stop offset="0" stop-color="#eaffff"/><stop offset=".22" stop-color="#00e5ff"/><stop offset=".55" stop-color="#007bff" stop-opacity=".9"/><stop offset="1" stop-color="#007bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="cyan-core"><stop stop-color="#007bff" stop-opacity="0"/><stop offset=".3" stop-color="#00e5ff" stop-opacity=".6"/><stop offset=".58" stop-color="#eaffff"/><stop offset=".74" stop-color="#00e5ff"/><stop offset="1" stop-color="#007bff" stop-opacity="0"/></linearGradient>
+</defs>
+<g id="streak-01" opacity="0.74">
+<ellipse cx="515.0" cy="34" rx="425.0" ry="12.5" fill="url(#purple-halo)"/>
+<ellipse cx="557.5" cy="34" rx="382.5" ry="4.2" fill="url(#purple-halo)"/>
+<path d="M90 34 Q387.5 32.2 591.5 31.9 Q761.5 32.7 940 34 Q761.5 35.3 591.5 36.1 Q387.5 35.8 90 34Z" fill="url(#purple-beam)"/>
+<path d="M100 34 L583.0 33.15 L935 34 L583.0 34.85Z" fill="url(#purple-core)"/>
+</g>
+<g id="streak-02" opacity="0.95">
+<ellipse cx="586.0" cy="76" rx="380.0" ry="22.5" fill="url(#cyan-halo)"/>
+<ellipse cx="624.0" cy="76" rx="342.0" ry="7.56" fill="url(#cyan-halo)"/>
+<path d="M206 76 Q472.0 72.76 654.4 72.22 Q806.4 73.66 966 76 Q806.4 78.34 654.4 79.78 Q472.0 79.24 206 76Z" fill="url(#cyan-beam)"/>
+<path d="M216 76 L646.8 74.47 L961 76 L646.8 77.53Z" fill="url(#cyan-core)"/>
+</g>
+<g id="streak-03" opacity="1">
+<ellipse cx="505.0" cy="111" rx="475.0" ry="28.75" fill="url(#purple-halo)"/>
+<ellipse cx="552.5" cy="111" rx="427.5" ry="9.66" fill="url(#purple-halo)"/>
+<path d="M30 111 Q362.5 106.86 590.5 106.17 Q780.5 108.01 980 111 Q780.5 113.99 590.5 115.83 Q362.5 115.14 30 111Z" fill="url(#purple-beam)"/>
+<path d="M40 111 L581.0 109.045 L975 111 L581.0 112.955Z" fill="url(#purple-core)"/>
+</g>
+<g id="streak-04" opacity="0.94">
+<ellipse cx="547.0" cy="151" rx="435.0" ry="16.25" fill="url(#cyan-halo)"/>
+<ellipse cx="590.5" cy="151" rx="391.5" ry="5.46" fill="url(#cyan-halo)"/>
+<path d="M112 151 Q416.5 148.66 625.3 148.27 Q799.3000000000001 149.31 982 151 Q799.3000000000001 152.69 625.3 153.73 Q416.5 153.34 112 151Z" fill="url(#cyan-beam)"/>
+<path d="M122 151 L616.5999999999999 149.895 L977 151 L616.5999999999999 152.105Z" fill="url(#cyan-core)"/>
+</g>
+<g id="streak-05" opacity="0.88">
+<ellipse cx="435.0" cy="189" rx="395.0" ry="21.25" fill="url(#purple-halo)"/>
+<ellipse cx="474.50000000000006" cy="189" rx="355.5" ry="7.14" fill="url(#purple-halo)"/>
+<path d="M40 189 Q316.5 185.94 506.09999999999997 185.43 Q664.1 186.79 830 189 Q664.1 191.21 506.09999999999997 192.57 Q316.5 192.06 40 189Z" fill="url(#purple-beam)"/>
+<path d="M50 189 L498.2 187.555 L825 189 L498.2 190.445Z" fill="url(#purple-core)"/>
+</g>
+<g id="streak-06" opacity="0.69">
+<ellipse cx="645.0" cy="224" rx="335.0" ry="10.0" fill="url(#cyan-halo)"/>
+<ellipse cx="678.5" cy="224" rx="301.5" ry="3.36" fill="url(#cyan-halo)"/>
+<path d="M310 224 Q544.5 222.56 705.3 222.32 Q839.3000000000001 222.96 980 224 Q839.3000000000001 225.04 705.3 225.68 Q544.5 225.44 310 224Z" fill="url(#cyan-beam)"/>
+<path d="M320 224 L698.5999999999999 223.32 L975 224 L698.5999999999999 224.68Z" fill="url(#cyan-core)"/>
+</g>
+</svg>

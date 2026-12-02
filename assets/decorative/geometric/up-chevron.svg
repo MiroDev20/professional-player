@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+  <title>Kairo — Competitive upward chevron</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#421375"/><stop offset=".24" stop-color="#9146FF"/><stop offset=".48" stop-color="#F5F5FA"/><stop offset=".68" stop-color="#6354A2"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#F5F5FA"/><stop offset=".18" stop-color="#9693B2"/><stop offset=".49" stop-color="#4E4B65"/><stop offset=".51" stop-color="#353245"/><stop offset="1" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9146FF"/><stop offset=".24" stop-color="#54229B"/><stop offset=".57" stop-color="#24133E"/><stop offset=".79" stop-color="#142D4A"/><stop offset="1" stop-color="#008DAD"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9146FF"/><stop offset=".3" stop-color="#D9BCFF"/><stop offset=".5" stop-color="#9146FF"/><stop offset=".8" stop-color="#00D9FF"/><stop offset="1" stop-color="#BDF7FF"/>
+    </linearGradient>
+  </defs>
+  <g id="chevron">
+  <path d="M238.24 116.00L128.00 50.50L17.76 116.00L17.76 77.50L128.00 12.00L238.24 77.50Z" fill="#101014"/>
+  <path d="M235.12 111.76L128.00 48.11L20.88 111.76L20.88 78.03L128.00 14.39L235.12 78.03Z" fill="url(#rim)"/>
+  <path d="M229.92 104.70L128.00 44.14L26.08 104.70L26.08 78.91L128.00 18.36L229.92 78.91Z" fill="url(#metal)"/>
+  <path d="M222.64 94.81L128.00 38.58L33.36 94.81L33.36 80.16L128.00 23.92L222.64 80.16Z" fill="#101014"/>
+  <path d="M220.56 91.98L128.00 36.98L35.44 91.98L35.44 80.51L128.00 25.52L220.56 80.51Z" fill="url(#face)"/>
+  <path d="M128.00 36.98L128.00 25.52L220.56 80.51L220.56 91.98Z" fill="#F5F5FA" opacity=".13"/>
+  <path d="M222.64 94.81L128.00 38.58L33.36 94.81L33.36 80.16L128.00 23.92L222.64 80.16Z" fill="none" stroke="url(#light)" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M229.92 104.70L128.00 44.14L26.08 104.70L26.08 78.91L128.00 18.36L229.92 78.91Z" fill="none" stroke="#F5F5FA" stroke-opacity=".38" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+</svg>

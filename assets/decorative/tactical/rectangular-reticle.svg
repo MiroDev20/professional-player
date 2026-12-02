@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="256" viewBox="0 0 512 256">
+  <title>Retícula rectangular competitiva de Kairo</title>
+  <desc>Marco HUD decorativo de centro transparente, con esquinas de enfoque y detalles metálicos violeta y cian.</desc>
+  <defs>
+    <linearGradient id="ta10-rim" gradientUnits="userSpaceOnUse" x1="12" y1="128" x2="500" y2="128">
+      <stop stop-color="#B42CFF"/><stop offset=".4" stop-color="#9146FF"/><stop offset=".65" stop-color="#6265EA"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="ta10-metal" x1="0%" y1="0%" x2="20%" y2="100%">
+      <stop stop-color="#F5F5FA"/><stop offset=".12" stop-color="#A9A6C4"/><stop offset=".39" stop-color="#56536D"/><stop offset=".52" stop-color="#1D1C2A"/><stop offset=".83" stop-color="#343246"/><stop offset="1" stop-color="#9694AC"/>
+    </linearGradient>
+    <linearGradient id="ta10-light" gradientUnits="userSpaceOnUse" x1="16" y1="128" x2="496" y2="128">
+      <stop stop-color="#E6BFFF"/><stop offset=".35" stop-color="#C477FF"/><stop offset=".67" stop-color="#A5A9FF"/><stop offset="1" stop-color="#C7FAFF"/>
+    </linearGradient>
+    <path id="ta10-outline" d="M45 20H467L492 45V211L467 236H45L20 211V45Z"/>
+  </defs>
+  <g id="outer-frame" fill="none" stroke-linejoin="miter">
+    <path d="M43 12H469L500 43V213L469 244H43L12 213V43Z M49 31H463L481 49V207L463 225H49L31 207V49Z" fill="#101014" fill-rule="evenodd" stroke="#24133E" stroke-width="2"/>
+    <path d="M44 16H468L496 44V212L468 240H44L16 212V44Z M47 28H465L484 47V209L465 228H47L28 209V47Z" fill="url(#ta10-metal)" fill-rule="evenodd" stroke="url(#ta10-rim)" stroke-width="1.6"/>
+    <path d="M45 20H467L492 45V211L467 236H45L20 211V45Z" stroke="url(#ta10-rim)" stroke-width="4.5"/>
+    <path d="M45 20H467L492 45V211L467 236H45L20 211V45Z" stroke="url(#ta10-light)" stroke-width="1.2"/>
+    <path d="M32 65V49L49 32H180 M332 224H463L480 207V191" stroke="#F5F5FA" stroke-width="1.2" opacity=".8"/>
+  </g>
+  <g id="edge-accents" fill="url(#ta10-rim)" stroke="url(#ta10-light)" stroke-width=".8">
+    <path d="M12 82L27 69V112L12 124Z M12 132L27 144V187L12 174Z"/>
+    <path d="M500 82L485 69V112L500 124Z M500 132L485 144V187L500 174Z"/>
+    <path d="M199 16L211 7H301L313 16L301 28H211Z" fill="#101014" stroke="url(#ta10-rim)" stroke-width="2"/>
+    <path d="M217 13H295L299 17L295 21H217L213 17Z"/>
+    <path d="M199 240L211 249H301L313 240L301 228H211Z" fill="#101014" stroke="url(#ta10-rim)" stroke-width="2"/>
+    <path d="M217 235H295L299 239L295 243H217L213 239Z"/>
+  </g>
+  <g id="focus-brackets" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <g id="focus-top-left"><path d="M63 99V63H111" stroke="#101014" stroke-width="10"/><path d="M63 99V63H111" stroke="#B42CFF" stroke-width="6"/><path d="M63 99V63H111" stroke="#E6BFFF" stroke-width="2"/></g>
+    <g id="focus-top-right"><path d="M449 99V63H401" stroke="#101014" stroke-width="10"/><path d="M449 99V63H401" stroke="#00D9FF" stroke-width="6"/><path d="M449 99V63H401" stroke="#C7FAFF" stroke-width="2"/></g>
+    <g id="focus-bottom-left"><path d="M63 157V193H111" stroke="#101014" stroke-width="10"/><path d="M63 157V193H111" stroke="#B42CFF" stroke-width="6"/><path d="M63 157V193H111" stroke="#E6BFFF" stroke-width="2"/></g>
+    <g id="focus-bottom-right"><path d="M449 157V193H401" stroke="#101014" stroke-width="10"/><path d="M449 157V193H401" stroke="#00D9FF" stroke-width="6"/><path d="M449 157V193H401" stroke="#C7FAFF" stroke-width="2"/></g>
+  </g>
+  <g id="alignment-ticks" fill="none" stroke="url(#ta10-rim)" stroke-width="1.8" opacity=".75">
+    <path d="M129 39V47M142 39V44M155 39V47M168 39V44M344 39V44M357 39V47M370 39V44M383 39V47"/>
+    <path d="M129 217V209M142 217V212M155 217V209M168 217V212M344 217V212M357 217V209M370 217V212M383 217V209"/>
+    <path d="M37 120H47M37 128H51M37 136H47M475 120H465M475 128H461M475 136H465"/>
+  </g>
+</svg>
