@@ -1,21 +1,21 @@
 {
   "items": [
     {
-      "platform": "youtube",
-      "title": "YouTube",
-      "description": "Plays and analysis",
-      "icon": "assets/social-icons/youtube.webp",
-      "url": "#social-links",
-      "featured": false,
-      "visible": true
-    },
-    {
       "platform": "twitch",
       "title": "Twitch",
       "description": "Streams and practice",
       "icon": "assets/social-icons/twitch.webp",
       "url": "#social-links",
       "featured": true,
+      "visible": true
+    },
+    {
+      "platform": "youtube",
+      "title": "YouTube",
+      "description": "Plays and analysis",
+      "icon": "assets/social-icons/youtube.webp",
+      "url": "#social-links",
+      "featured": false,
       "visible": true
     },
     {

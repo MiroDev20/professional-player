@@ -132,9 +132,13 @@ function createElement(tagName, className, text) {
     return element;
 }
 
-function setImageSource(image, imagePath, altText) {
+function setImageSource(image, imagePath, altText, { lazy = false } = {}) {
     image.alt = altText;
-    image.hidden = true;
+    image.hidden = !lazy;
+    if (lazy) {
+        image.loading = 'lazy';
+    }
+
     image.addEventListener('load', () => {
         image.hidden = false;
     }, { once: true });
@@ -221,10 +225,9 @@ function renderClips(clips) {
         article.dataset.mediaId = `clip-${index + 1}`;
         title.id = titleId;
         preview.dataset.playerSlot = '';
-        setImageSource(thumbnail, clip.thumbnail, '');
+        setImageSource(thumbnail, clip.thumbnail, '', { lazy: true });
         thumbnail.width = 1280;
         thumbnail.height = 720;
-        thumbnail.loading = 'lazy';
         thumbnail.decoding = 'async';
         preview.append(thumbnail);
         playButton.type = 'button';
