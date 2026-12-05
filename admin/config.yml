@@ -1,0 +1,180 @@
+backend:
+    name: github
+    repo: MiroDev20/professional-player
+    branch: main
+    base_url: https://professional-player-flame.vercel.app
+    auth_endpoint: api/auth
+
+publish_mode: editorial_workflow
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+    - name: contenido
+      label: Contenido de Kairo
+      files:
+          - file: content/profile.json
+            label: Perfil
+            name: perfil
+            fields:
+                - label: Nombre de marca
+                  name: brandName
+                  widget: string
+                  required: true
+                - label: Nombre visible
+                  name: displayName
+                  widget: string
+                  required: true
+                - label: Biografía
+                  name: bio
+                  widget: text
+                  required: true
+                - label: Avatar
+                  name: avatar
+                  widget: image
+                  required: true
+                - label: Portada
+                  name: cover
+                  widget: image
+                  required: true
+                - label: Texto del llamado a la acción
+                  name: ctaText
+                  widget: string
+                  required: true
+                - label: Destino del llamado a la acción
+                  name: ctaUrl
+                  widget: string
+                  required: true
+                  pattern:
+                      - '^(https?://[^ ]+|mailto:[^ @]+@[^ @]+|#[A-Za-z][A-Za-z0-9_-]*)$'
+                      - 'Usa una URL HTTP/HTTPS, mailto: o un ancla interna como #social-links.'
+
+          - file: content/links.json
+            label: Enlaces
+            name: enlaces
+            fields:
+                - label: Enlaces sociales y personalizados
+                  name: items
+                  widget: list
+                  summary: '{{fields.title}}'
+                  fields:
+                      - label: Plataforma
+                        name: platform
+                        widget: select
+                        options:
+                            - { label: Twitch, value: twitch }
+                            - { label: YouTube, value: youtube }
+                            - { label: X, value: x }
+                            - { label: TikTok, value: tiktok }
+                            - { label: Discord, value: discord }
+                            - { label: OP.GG, value: opgg }
+                            - { label: Correo, value: email }
+                            - { label: Personalizado, value: custom }
+                      - label: Nombre del enlace
+                        name: title
+                        widget: string
+                        required: true
+                      - label: Descripción
+                        name: description
+                        widget: string
+                        required: true
+                      - label: Icono
+                        name: icon
+                        widget: image
+                        required: true
+                      - label: URL del enlace
+                        name: url
+                        widget: string
+                        required: true
+                        pattern:
+                            - '^(https?://[^ ]+|mailto:[^ @]+@[^ @]+|#[A-Za-z][A-Za-z0-9_-]*)$'
+                            - 'Usa HTTP/HTTPS, mailto: o un ancla interna.'
+                      - label: Enlace destacado
+                        name: featured
+                        widget: boolean
+                        default: false
+                      - label: Visible en el perfil
+                        name: visible
+                        widget: boolean
+                        default: true
+
+          - file: content/clips.json
+            label: Jugadas y análisis
+            name: clips
+            fields:
+                - label: Clips
+                  name: items
+                  widget: list
+                  summary: '{{fields.title}}'
+                  fields:
+                      - label: Título
+                        name: title
+                        widget: string
+                        required: true
+                      - label: Categoría
+                        name: category
+                        widget: string
+                        required: true
+                      - label: Miniatura
+                        name: thumbnail
+                        widget: image
+                        required: true
+                      - label: URL del clip
+                        name: url
+                        widget: string
+                        required: false
+                        pattern:
+                            - '^(|https://(www\.)?(youtube\.com|youtu\.be|youtube-nocookie\.com|twitch\.tv|clips\.twitch\.tv)(/|$).*)$'
+                            - 'Usa una URL HTTPS de YouTube o Twitch; dejala vacía para mantener la reproducción deshabilitada.'
+                      - label: Visible en el perfil
+                        name: visible
+                        widget: boolean
+                        default: true
+
+          - file: content/events.json
+            label: Agenda competitiva
+            name: agenda
+            fields:
+                - label: Eventos
+                  name: items
+                  widget: list
+                  summary: '{{fields.title}}'
+                  fields:
+                      - label: Título
+                        name: title
+                        widget: string
+                        required: true
+                      - label: Categoría
+                        name: category
+                        widget: string
+                        required: true
+                      - label: Fecha (AAAA-MM-DD)
+                        name: date
+                        widget: string
+                        required: true
+                        pattern:
+                            - '^\d{4}-\d{2}-\d{2}$'
+                            - Usa el formato AAAA-MM-DD.
+                      - label: Hora local (HH:MM)
+                        name: time
+                        widget: string
+                        required: true
+                        pattern:
+                            - '^([01]\d|2[0-3]):[0-5]\d$'
+                            - Usa una hora entre 00:00 y 23:59.
+                      - label: Zona horaria IANA
+                        name: timeZone
+                        widget: string
+                        required: true
+                        hint: Por ejemplo, America/Bogota.
+                      - label: Enlace del evento
+                        name: url
+                        widget: string
+                        required: false
+                        pattern:
+                            - '^(|https?://[^ ]+)$'
+                            - 'Usa una URL HTTP o HTTPS.'
+                      - label: Visible en el perfil
+                        name: visible
+                        widget: boolean
+                        default: true

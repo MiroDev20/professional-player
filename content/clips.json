@@ -1,0 +1,25 @@
+{
+    "items": [
+        {
+            "title": "How to Gain Mid Priority Without Losing Resources",
+            "category": "Guide",
+            "thumbnail": "assets/thumbnails/mid-lane-priority.webp",
+            "url": "",
+            "visible": true
+        },
+        {
+            "title": "The Play That Changed the Match",
+            "category": "Featured Play",
+            "thumbnail": "assets/thumbnails/game-changing-play.webp",
+            "url": "",
+            "visible": true
+        },
+        {
+            "title": "Behind a Competitive Match",
+            "category": "Analysis",
+            "thumbnail": "assets/thumbnails/competitive-match-analysis.webp",
+            "url": "",
+            "visible": true
+        }
+    ]
+}

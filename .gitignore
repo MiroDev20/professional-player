@@ -1,3 +1,5 @@
 .impeccable/
 .gemini/
 docs/
+/admin/config.local.yml
+/.env.local

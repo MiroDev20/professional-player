@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kairo | League of Legends, Plays & Analysis</title>
-  <meta name="description" content="Meet Kairo, a fictional esports profile: plays, analysis, competitive schedule, community, and business contact.">
+  <title>Link in Bio</title>
+  <meta name="description" content="Esports gameplay, analysis, competitive schedule, community, and business contact.">
   <meta name="theme-color" content="#101014">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="noindex, nofollow">
@@ -12,8 +12,8 @@
   <!-- SEO: set the canonical URL, og:url, and absolute og:image URL before publishing. -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="Kairo">
-  <meta property="og:title" content="Kairo | Follow Me into the Rift">
+  <meta property="og:site_name" content="Link in Bio">
+  <meta property="og:title" content="Link in Bio">
   <meta property="og:description" content="Gameplay, analysis, and strategy from a personal esports brand.">
   <meta property="og:image" content="assets/metadata/open-graph.webp">
   <meta property="og:image:width" content="1200">
@@ -24,8 +24,6 @@
   <link rel="apple-touch-icon" href="assets/metadata/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="styles.css">
 
-  <!-- CSS phase: load local WOFF2 files with @font-face and link css/styles.css. -->
-  <!-- JS phase: link js/main.js as a module; hydrate collections from independent data. -->
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -38,26 +36,28 @@
     <!-- 01. PROFILE & IDENTITY -->
     <header class="profile" id="profile">
       <div class="profile__visual">
-        <img class="profile__cover" src="assets/identity/kairo-profile-banner.webp" width="1920" height="1080" alt="" decoding="async">
+        <img class="profile__cover" data-profile-cover width="1920" height="1080" alt="" decoding="async" hidden>
         <img class="profile__orbit" src="assets/decorative/energy/orbital-arc.webp" width="1024" height="512" alt="" aria-hidden="true" decoding="async">
-        <img class="profile__portrait" src="assets/identity/kairo-profile-cutout.png" width="1024" height="1536" alt="Portrait of Sebastián Vega, a fictional character, wearing the Nebula Core jersey" fetchpriority="high" decoding="async">
+        <img class="profile__portrait" data-profile-avatar width="1024" height="1536" alt="" fetchpriority="high" decoding="async" hidden>
       </div>
       <div class="profile__identity">
         <img class="profile__logo" src="assets/identity/kairo-logo.webp" alt="" decoding="async">
-        <h1 class="profile__alias">Kairo</h1>
-        <p class="profile__name">Sebastián Vega</p>
+        <h1 class="profile__alias" data-profile-brand-name></h1>
+        <p class="profile__name" data-profile-display-name></p>
         <p class="profile__role">League of Legends · Mid lane</p>
         <div class="profile__team">
           <img src="assets/identity/nebula-core-logo.webp" alt="" decoding="async">
           <span>Nebula Core</span>
           <span>Latin America</span>
         </div>
-        <p class="profile__bio">Professional League of Legends player. I compete in the Rift, analyze every match, and share the journey behind competitive play.</p>
-        <a class="button button--primary" href="#social-links">Follow Me into the Rift</a>
+        <p class="profile__bio" data-profile-bio></p>
+        <a class="button button--primary" data-profile-cta></a>
       </div>
     </header>
 
     <main class="main-content" id="main-content">
+      <p class="section__notice" id="content-error" role="alert" hidden></p>
+
       <!-- 02. SOCIAL & CUSTOM LINKS -->
       <nav class="social-links section" id="social-links" aria-labelledby="social-heading">
         <header class="section__header">
@@ -65,72 +65,7 @@
           <p>Find my content and become part of the community.</p>
         </header>
         <p class="section__notice" id="social-notice">Fictional demo channels. External destinations will be available soon.</p>
-        <!-- Initial static content; in JS, render from a collection with no artificial limit. -->
-        <ul class="social-links__list" id="social-list" data-collection="social-links" aria-describedby="social-notice">
-          <li class="social-links__item social-links__item--featured" data-platform="twitch">
-            <a class="social-card social-card--featured" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/twitch.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">Twitch</span>
-                <span class="social-card__description">Streams and practice</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="youtube">
-            <a class="social-card" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/youtube.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">YouTube</span>
-                <span class="social-card__description">Plays and analysis</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="x">
-            <a class="social-card" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/x.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">X</span>
-                <span class="social-card__description">Competitive updates</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="tiktok">
-            <a class="social-card" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/tiktok.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">TikTok</span>
-                <span class="social-card__description">Clips and tips</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="discord">
-            <a class="social-card" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/discord.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">Discord</span>
-                <span class="social-card__description">Community</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="opgg">
-            <a class="social-card" href="#social-links">
-              <img class="social-card__icon" src="assets/social-icons/opgg.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">OP.GG</span>
-                <span class="social-card__description">Competitive profile</span>
-              </span>
-            </a>
-          </li>
-          <li class="social-links__item" data-platform="email">
-            <a class="social-card" href="#contact">
-              <img class="social-card__icon" src="assets/social-icons/email.webp" width="512" height="512" alt="" decoding="async">
-              <span class="social-card__content">
-                <span class="social-card__title">Business Email</span>
-                <span class="social-card__description">Collaborations and proposals</span>
-              </span>
-            </a>
-          </li>
-        </ul>
+        <ul class="social-links__list" id="social-list" data-collection="social-links" aria-describedby="social-notice"></ul>
       </nav>
 
       <!-- 03. PLAYS & ANALYSIS -->
@@ -140,50 +75,7 @@
           <h2 id="gameplay-heading">Plays & Analysis</h2>
           <p>Learn from every match and relive the decisive moments.</p>
         </header>
-        <ul class="media__list" id="media-list" data-collection="media">
-          <li class="media__item">
-            <article class="media-card" data-media-id="mid-lane-priority" aria-labelledby="mid-lane-priority-title">
-              <div class="media-card__preview" data-player-slot>
-                <img src="assets/thumbnails/mid-lane-priority.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
-              </div>
-              <div class="media-card__body">
-                <p class="media-card__category">Guide</p>
-                <h3 id="mid-lane-priority-title">How to Gain Mid Priority Without Losing Resources</h3>
-                <p class="media-card__availability">Demo video · Playback unavailable</p>
-                <button class="button button--secondary" type="button" data-play disabled>Play<span class="visually-hidden">: How to Gain Mid Priority Without Losing Resources</span></button>
-                <!-- JS: mount the official player only with an authorized ID; add an alternate external link. -->
-              </div>
-            </article>
-          </li>
-          <li class="media__item">
-            <article class="media-card" data-media-id="game-changing-play" aria-labelledby="game-changing-play-title">
-              <div class="media-card__preview" data-player-slot>
-                <img src="assets/thumbnails/game-changing-play.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
-              </div>
-              <div class="media-card__body">
-                <p class="media-card__category">Featured Play</p>
-                <h3 id="game-changing-play-title">The Play That Changed the Match</h3>
-                <p class="media-card__availability">Demo video · Playback unavailable</p>
-                <button class="button button--secondary" type="button" data-play disabled>Play<span class="visually-hidden">: The Play That Changed the Match</span></button>
-                <!-- JS: mount the official player only with an authorized ID; add an alternate external link. -->
-              </div>
-            </article>
-          </li>
-          <li class="media__item">
-            <article class="media-card" data-media-id="competitive-match-analysis" aria-labelledby="competitive-match-analysis-title">
-              <div class="media-card__preview" data-player-slot>
-                <img src="assets/thumbnails/competitive-match-analysis.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
-              </div>
-              <div class="media-card__body">
-                <p class="media-card__category">Analysis</p>
-                <h3 id="competitive-match-analysis-title">Behind a Competitive Match</h3>
-                <p class="media-card__availability">Demo video · Playback unavailable</p>
-                <button class="button button--secondary" type="button" data-play disabled>Play<span class="visually-hidden">: Behind a Competitive Match</span></button>
-                <!-- JS: mount the official player only with an authorized ID; add an alternate external link. -->
-              </div>
-            </article>
-          </li>
-        </ul>
+        <ul class="media__list" id="media-list" data-collection="media"></ul>
       </section>
 
       <!-- 04. COMPETITIVE SCHEDULE -->
@@ -193,43 +85,8 @@
           <h2 id="schedule-heading">Competitive Schedule</h2>
           <p>Practice, analysis, and community sessions.</p>
         </header>
-        <p class="section__notice">Fictional schedule · Example times in Colombia (UTC−5).</p>
-        <!-- Editable example dates. JS: hide past events and show the empty state. -->
-        <ul class="schedule__list" id="event-list" data-collection="events">
-          <li class="schedule__item">
-            <article class="event-card" data-event-id="training" aria-labelledby="training-title">
-              <div class="event-card__date" aria-hidden="true"><span>05</span><span>DEC</span></div>
-              <div class="event-card__body">
-                <p class="event-card__category">Streaming</p>
-                <h3 id="training-title">Ranked Practice</h3>
-                <time datetime="2026-12-05T18:00:00-05:00">December 5, 2026 · 6:00 PM (UTC−5)</time>
-                <p class="event-card__availability">External link pending</p>
-              </div>
-            </article>
-          </li>
-          <li class="schedule__item">
-            <article class="event-card" data-event-id="replay-analysis" aria-labelledby="replay-analysis-title">
-              <div class="event-card__date" aria-hidden="true"><span>08</span><span>DEC</span></div>
-              <div class="event-card__body">
-                <p class="event-card__category">Analysis</p>
-                <h3 id="replay-analysis-title">Match Analysis</h3>
-                <time datetime="2026-12-08T19:00:00-05:00">December 8, 2026 · 7:00 PM (UTC−5)</time>
-                <p class="event-card__availability">External link pending</p>
-              </div>
-            </article>
-          </li>
-          <li class="schedule__item">
-            <article class="event-card" data-event-id="community-session" aria-labelledby="community-session-title">
-              <div class="event-card__date" aria-hidden="true"><span>12</span><span>DEC</span></div>
-              <div class="event-card__body">
-                <p class="event-card__category">Community</p>
-                <h3 id="community-session-title">Community Matches</h3>
-                <time datetime="2026-12-12T17:00:00-05:00">December 12, 2026 · 5:00 PM (UTC−5)</time>
-                <p class="event-card__availability">External link pending</p>
-              </div>
-            </article>
-          </li>
-        </ul>
+        <p class="section__notice">Fictional schedule · Event times use each event's listed time zone.</p>
+        <ul class="schedule__list" id="event-list" data-collection="events"></ul>
         <p class="schedule__empty" id="schedule-empty" role="status" hidden>No upcoming events scheduled.</p>
       </section>
 
@@ -274,8 +131,8 @@
     <!-- 06. FOOTER -->
     <footer class="site-footer" id="footer">
       <img class="site-footer__symbol" src="assets/identity/kairo-symbol.webp" alt="" loading="lazy" decoding="async">
-      <p class="site-footer__name">Kairo</p>
-      <p>Demo Link in Bio project. Sebastián Vega and Nebula Core are fictional. Not officially affiliated with Riot Games or the platforms mentioned.</p>
+      <p class="site-footer__name" data-profile-brand-name></p>
+      <p>Demo Link in Bio project. Names, teams, and scenarios are fictional. Not officially affiliated with Riot Games or the platforms mentioned.</p>
       <nav class="site-footer__nav" aria-label="Footer navigation">
         <a href="#social-links">Channels</a>
         <a href="#contact">Contact</a>
@@ -283,5 +140,6 @@
       </nav>
     </footer>
   </div>
+  <script type="module" src="scripts/main.js"></script>
 </body>
 </html>
