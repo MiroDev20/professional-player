@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { runInNewContext } from 'node:vm';
 
 import authHandler from '../api/auth.js';
 import callbackHandler from '../api/callback.js';
+import { createCallbackHtml } from '../lib/decap-oauth.js';
 
 const OAUTH_ENV = {
     CMS_ORIGIN: 'https://professional-player-flame.vercel.app',
@@ -46,6 +48,77 @@ function createResponse() {
         }
     };
 }
+
+test('callback completes Decap handshake before sending the token', () => {
+    const cmsOrigin = 'https://professional-player-flame.vercel.app';
+    const html = createCallbackHtml('test-token', cmsOrigin, 'test-nonce');
+    const script = html.match(/<script nonce="[^"]+">([\s\S]*?)<\/script>/)[1];
+    const messages = [];
+    const listeners = new Set();
+    const parentWindow = {
+        postMessage(message, targetOrigin) {
+            messages.push({ message, targetOrigin });
+        }
+    };
+    const popupWindow = {
+        opener: parentWindow,
+        addEventListener(type, listener) {
+            if (type === 'message') {
+                listeners.add(listener);
+            }
+        },
+        removeEventListener(type, listener) {
+            if (type === 'message') {
+                listeners.delete(listener);
+            }
+        },
+        close() {
+            this.closed = true;
+        }
+    };
+    const dispatchMessage = (event) => {
+        for (const listener of listeners) {
+            listener(event);
+        }
+    };
+
+    runInNewContext(script, { window: popupWindow });
+
+    assert.deepEqual(messages, [{
+        message: 'authorizing:github',
+        targetOrigin: cmsOrigin
+    }]);
+
+    dispatchMessage({
+        source: parentWindow,
+        origin: 'https://untrusted.example',
+        data: 'authorizing:github'
+    });
+    dispatchMessage({
+        source: {},
+        origin: cmsOrigin,
+        data: 'authorizing:github'
+    });
+    assert.equal(messages.length, 1);
+
+    dispatchMessage({
+        source: parentWindow,
+        origin: cmsOrigin,
+        data: 'authorizing:github'
+    });
+
+    assert.equal(messages.length, 2);
+    assert.equal(
+        messages[1].message,
+        `authorization:github:success:${JSON.stringify({
+            token: 'test-token',
+            provider: 'github'
+        })}`
+    );
+    assert.equal(messages[1].targetOrigin, cmsOrigin);
+    assert.equal(popupWindow.closed, true);
+    assert.equal(listeners.size, 0);
+});
 
 test('auth endpoint redirects to GitHub with a one-time state cookie', (t) => {
     useOAuthEnvironment(t);
