@@ -98,11 +98,10 @@
           <p>Available for brand collaborations, interviews, events, and projects with other players.</p>
         </header>
         <p class="contact__email">Fictional email: <span>business@kairo.example</span></p>
-        <p class="section__notice" id="contact-notice">Demo form disabled. Do not enter real personal data.</p>
-        <!-- Enable only after configuring an authorized provider and destination.
-             Complement native validation with validation and states in JS. -->
-        <form class="contact-form" id="contact-form" method="post" aria-describedby="contact-notice" autocomplete="off">
-          <fieldset class="contact-form__fields" disabled>
+        <p class="section__notice" id="contact-notice">This is a fictional demo. FormSubmit sends messages to the site creator and retains them for 30 days. Please do not share sensitive information.</p>
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/mirodev20@gmail.com" method="post" aria-describedby="contact-notice" autocomplete="off">
+          <input type="hidden" name="_subject" value="[Kairo] Business collaboration">
+          <fieldset class="contact-form__fields">
             <legend>Collaboration Details</legend>
             <div class="form-field">
               <label for="contact-name">Name</label>
@@ -141,5 +140,6 @@
     </footer>
   </div>
   <script type="module" src="scripts/main.js"></script>
+  <script src="thank-you-redirect.js" defer></script>
 </body>
 </html>
